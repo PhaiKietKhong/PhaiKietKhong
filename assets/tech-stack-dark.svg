@@ -6,52 +6,46 @@
   </defs>
   <style>
     
-    @keyframes cardFadeIn {
-      from { opacity: 0; transform: translateY(-6px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
     @keyframes waveDrop {
-      0%     { opacity: 0; transform: translateY(-28px); animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); }
-      4.2%   { opacity: 1; transform: translateY(3px);   animation-timing-function: ease-out; }
-      5.8%   { opacity: 1; transform: translateY(0); }
-      85%    { opacity: 1; transform: translateY(0);     animation-timing-function: ease-in; }
-      91%    { opacity: 0; transform: translateY(16px); }
-      100%   { opacity: 0; transform: translateY(-28px); }
+      0%     { opacity: 0; transform: translateY(-24px); animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); }
+      3.4%   { opacity: 1; transform: translateY(2px);   animation-timing-function: ease-out; }
+      4.6%   { opacity: 1; transform: translateY(0); }
+      92%    { opacity: 1; transform: translateY(0);     animation-timing-function: ease-in; }
+      96%    { opacity: 0; transform: translateY(12px); }
+      100%   { opacity: 0; transform: translateY(-24px); }
     }
-    .tech-shell { animation: cardFadeIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) 0.22s both; }
-    .tech-hdr   { animation: waveDrop 9s linear 0.34s infinite both; }
-    .tech-lbl-0 { animation: waveDrop 9s linear 0.48s infinite both; }
-    .t-0-0 { animation: waveDrop 9s linear 0.56s infinite both; }
-    .t-0-1 { animation: waveDrop 9s linear 0.63s infinite both; }
-    .t-0-2 { animation: waveDrop 9s linear 0.69s infinite both; }
-    .t-0-3 { animation: waveDrop 9s linear 0.76s infinite both; }
-    .t-0-4 { animation: waveDrop 9s linear 0.82s infinite both; }
-    .tech-lbl-1 { animation: waveDrop 9s linear 0.7s infinite both; }
-    .t-1-0 { animation: waveDrop 9s linear 0.78s infinite both; }
-    .t-1-1 { animation: waveDrop 9s linear 0.84s infinite both; }
-    .t-1-2 { animation: waveDrop 9s linear 0.91s infinite both; }
-    .t-1-3 { animation: waveDrop 9s linear 0.98s infinite both; }
-    .t-1-4 { animation: waveDrop 9s linear 1.04s infinite both; }
-    .tech-lbl-2 { animation: waveDrop 9s linear 0.92s infinite both; }
-    .t-2-0 { animation: waveDrop 9s linear 1s infinite both; }
-    .t-2-1 { animation: waveDrop 9s linear 1.06s infinite both; }
-    .t-2-2 { animation: waveDrop 9s linear 1.13s infinite both; }
-    .t-2-3 { animation: waveDrop 9s linear 1.2s infinite both; }
-    .t-2-4 { animation: waveDrop 9s linear 1.26s infinite both; }
+    .tech-hdr { animation: waveDrop 10s linear 0.22s infinite both; }
+    .tech-lbl-0 { animation: waveDrop 10s linear 0.34s infinite both; }
+    .t-0-0 { animation: waveDrop 10s linear 0.4s infinite both; }
+    .t-0-1 { animation: waveDrop 10s linear 0.47s infinite both; }
+    .t-0-2 { animation: waveDrop 10s linear 0.53s infinite both; }
+    .t-0-3 { animation: waveDrop 10s linear 0.59s infinite both; }
+    .t-0-4 { animation: waveDrop 10s linear 0.66s infinite both; }
+    .tech-lbl-1 { animation: waveDrop 10s linear 0.56s infinite both; }
+    .t-1-0 { animation: waveDrop 10s linear 0.62s infinite both; }
+    .t-1-1 { animation: waveDrop 10s linear 0.69s infinite both; }
+    .t-1-2 { animation: waveDrop 10s linear 0.75s infinite both; }
+    .t-1-3 { animation: waveDrop 10s linear 0.81s infinite both; }
+    .t-1-4 { animation: waveDrop 10s linear 0.88s infinite both; }
+    .tech-lbl-2 { animation: waveDrop 10s linear 0.78s infinite both; }
+    .t-2-0 { animation: waveDrop 10s linear 0.84s infinite both; }
+    .t-2-1 { animation: waveDrop 10s linear 0.91s infinite both; }
+    .t-2-2 { animation: waveDrop 10s linear 0.97s infinite both; }
+    .t-2-3 { animation: waveDrop 10s linear 1.04s infinite both; }
+    .t-2-4 { animation: waveDrop 10s linear 1.1s infinite both; }
     @media (prefers-reduced-motion: reduce) {
-      .tech-shell, .tech-hdr, .tech-lbl-0, .t-0-0, .t-0-1, .t-0-2, .t-0-3, .t-0-4, .tech-lbl-1, .t-1-0, .t-1-1, .t-1-2, .t-1-3, .t-1-4, .tech-lbl-2, .t-2-0, .t-2-1, .t-2-2, .t-2-3, .t-2-4 { animation: none !important; opacity: 1 !important; transform: none !important; }
+      .tech-hdr, .tech-lbl-0, .t-0-0, .t-0-1, .t-0-2, .t-0-3, .t-0-4, .tech-lbl-1, .t-1-0, .t-1-1, .t-1-2, .t-1-3, .t-1-4, .tech-lbl-2, .t-2-0, .t-2-1, .t-2-2, .t-2-3, .t-2-4 { animation: none !important; opacity: 1 !important; transform: none !important; }
     }
   </style>
-  <g class="tech-shell">
-    <g clip-path="url(#tech_clip_dark)">
-      <rect x="0" y="0" width="840" height="218" fill="#121113" />
-      <g class="tech-hdr">
-        <svg x="20" y="18" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#e78a53" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg>
-        <text x="44" y="31" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">
-          <tspan fill="#e78a53">$</tspan><tspan fill="#f5f1ec"> ls tech-stack/</tspan>
-        </text>
-      </g>
-      
+  <g clip-path="url(#tech_clip_dark)">
+    <rect x="0" y="0" width="840" height="218" fill="#121113" />
+    <g class="tech-hdr">
+      <svg x="20" y="18" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#e78a53" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg>
+      <text x="44" y="31" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">
+        <tspan fill="#e78a53">$</tspan><tspan fill="#f5f1ec"> ls tech-stack/</tspan>
+      </text>
+    </g>
+    
     <!-- Row: Languages -->
     <g class="tech-lbl-0">
       <svg x="20" y="67" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#8db3b3" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
@@ -147,7 +141,6 @@
         <svg x="706" y="171" width="16" height="16" viewBox="0 0 24 24"><path d="m12 1.608 12 20.784H0Z" fill="#e5e0d9" /></svg>
         <text x="730" y="183.5" fill="#f5f1ec" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Vercel</text>
       </g>
-    </g>
-    <rect x="0.5" y="0.5" width="839" height="217" rx="6" ry="6" fill="none" stroke="#322f35" stroke-width="1" />
   </g>
+  <rect x="0.5" y="0.5" width="839" height="217" rx="6" ry="6" fill="none" stroke="#322f35" stroke-width="1" />
 </svg>

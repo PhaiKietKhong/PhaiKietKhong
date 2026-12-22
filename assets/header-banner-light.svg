@@ -14,22 +14,17 @@
   </defs>
   <style>
     
-    @keyframes cardFadeIn {
-      from { opacity: 0; transform: translateY(-6px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
     @keyframes waveDrop {
-      0%     { opacity: 0; transform: translateY(-28px); animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); }
-      4.2%   { opacity: 1; transform: translateY(3px);   animation-timing-function: ease-out; }
-      5.8%   { opacity: 1; transform: translateY(0); }
-      85%    { opacity: 1; transform: translateY(0);     animation-timing-function: ease-in; }
-      91%    { opacity: 0; transform: translateY(16px); }
-      100%   { opacity: 0; transform: translateY(-28px); }
+      0%     { opacity: 0; transform: translateY(-24px); animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); }
+      3.4%   { opacity: 1; transform: translateY(2px);   animation-timing-function: ease-out; }
+      4.6%   { opacity: 1; transform: translateY(0); }
+      92%    { opacity: 1; transform: translateY(0);     animation-timing-function: ease-in; }
+      96%    { opacity: 0; transform: translateY(12px); }
+      100%   { opacity: 0; transform: translateY(-24px); }
     }
-    .hero-shell { animation: cardFadeIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) 0s both; }
-    .hero-pill  { animation: waveDrop 9s linear 0.66s infinite both; }
-    .hero-bio-1 { animation: waveDrop 9s linear 0.80s infinite both; }
-    .hero-bio-2 { animation: waveDrop 9s linear 0.94s infinite both; }
+    .hero-pill  { animation: waveDrop 10s linear 0.66s infinite both; }
+    .hero-bio-1 { animation: waveDrop 10s linear 0.78s infinite both; }
+    .hero-bio-2 { animation: waveDrop 10s linear 0.90s infinite both; }
     .title-char { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 38px; font-weight: 700; text-anchor: middle; }
     .cipher { fill: #c96a33; opacity: 0; }
     .f0 { animation: tick0 0.28s steps(1, end) infinite; }
@@ -47,72 +42,71 @@
     .d0 { animation-delay: 0s; }
     .d1 { animation-delay: -0.05s; }
     .d2 { animation-delay: -0.14s; }
-    .d3 { animation-delay: -0.08s; }
+    .d3 { animation-delay: -0.09s; }
     .d4 { animation-delay: -0.19s; }
     .d5 { animation-delay: -0.04s; }
-    .d6 { animation-delay: -0.13s; }
+    .d6 { animation-delay: -0.12s; }
     .d7 { animation-delay: -0.22s; }
     .d8 { animation-delay: -0.1s; }
     .d9 { animation-delay: -0.17s; }
-    .cursor-wrap { animation: waveDrop 9s linear 0.62s infinite both; }
-    .cursor { fill: #c96a33; animation: blink 0.95s steps(1, end) infinite; }
+    .cursor-wrap { animation: waveDrop 10s linear 0.60s infinite both; }
+    .cursor { fill: #c96a33; animation: blink 1.05s steps(1, end) infinite; }
     @keyframes blink { 0%, 50% { opacity: 0.95; } 50.01%, 100% { opacity: 0; } }
-    .char-drop-0 { animation: waveDrop 9s linear 0s infinite both; }
-    .sc-wrap-0 { animation: scLocal 9s linear 0s infinite both; }
-    .rev-0 { animation: revLocal 9s linear 0s infinite both; }
-    .char-drop-1 { animation: waveDrop 9s linear 0.06s infinite both; }
-    .sc-wrap-1 { animation: scLocal 9s linear 0.06s infinite both; }
-    .rev-1 { animation: revLocal 9s linear 0.06s infinite both; }
-    .char-drop-2 { animation: waveDrop 9s linear 0.12s infinite both; }
-    .sc-wrap-2 { animation: scLocal 9s linear 0.12s infinite both; }
-    .rev-2 { animation: revLocal 9s linear 0.12s infinite both; }
-    .char-drop-3 { animation: waveDrop 9s linear 0.18s infinite both; }
-    .sc-wrap-3 { animation: scLocal 9s linear 0.18s infinite both; }
-    .rev-3 { animation: revLocal 9s linear 0.18s infinite both; }
-    .char-drop-4 { animation: waveDrop 9s linear 0.24s infinite both; }
-    .sc-wrap-4 { animation: scLocal 9s linear 0.24s infinite both; }
-    .rev-4 { animation: revLocal 9s linear 0.24s infinite both; }
-    .char-drop-5 { animation: waveDrop 9s linear 0.3s infinite both; }
-    .sc-wrap-5 { animation: scLocal 9s linear 0.3s infinite both; }
-    .rev-5 { animation: revLocal 9s linear 0.3s infinite both; }
-    .char-drop-6 { animation: waveDrop 9s linear 0.36s infinite both; }
-    .sc-wrap-6 { animation: scLocal 9s linear 0.36s infinite both; }
-    .rev-6 { animation: revLocal 9s linear 0.36s infinite both; }
-    .char-drop-7 { animation: waveDrop 9s linear 0.42s infinite both; }
-    .sc-wrap-7 { animation: scLocal 9s linear 0.42s infinite both; }
-    .rev-7 { animation: revLocal 9s linear 0.42s infinite both; }
-    .char-drop-8 { animation: waveDrop 9s linear 0.48s infinite both; }
-    .sc-wrap-8 { animation: scLocal 9s linear 0.48s infinite both; }
-    .rev-8 { animation: revLocal 9s linear 0.48s infinite both; }
-    .char-drop-9 { animation: waveDrop 9s linear 0.54s infinite both; }
-    .sc-wrap-9 { animation: scLocal 9s linear 0.54s infinite both; }
-    .rev-9 { animation: revLocal 9s linear 0.54s infinite both; }
+    .char-drop-0 { animation: waveDrop 10s linear 0s infinite both; }
+    .sc-wrap-0 { animation: scLocal 10s linear 0s infinite both; }
+    .rev-0 { animation: revLocal 10s linear 0s infinite both; }
+    .char-drop-1 { animation: waveDrop 10s linear 0.06s infinite both; }
+    .sc-wrap-1 { animation: scLocal 10s linear 0.06s infinite both; }
+    .rev-1 { animation: revLocal 10s linear 0.06s infinite both; }
+    .char-drop-2 { animation: waveDrop 10s linear 0.12s infinite both; }
+    .sc-wrap-2 { animation: scLocal 10s linear 0.12s infinite both; }
+    .rev-2 { animation: revLocal 10s linear 0.12s infinite both; }
+    .char-drop-3 { animation: waveDrop 10s linear 0.18s infinite both; }
+    .sc-wrap-3 { animation: scLocal 10s linear 0.18s infinite both; }
+    .rev-3 { animation: revLocal 10s linear 0.18s infinite both; }
+    .char-drop-4 { animation: waveDrop 10s linear 0.24s infinite both; }
+    .sc-wrap-4 { animation: scLocal 10s linear 0.24s infinite both; }
+    .rev-4 { animation: revLocal 10s linear 0.24s infinite both; }
+    .char-drop-5 { animation: waveDrop 10s linear 0.3s infinite both; }
+    .sc-wrap-5 { animation: scLocal 10s linear 0.3s infinite both; }
+    .rev-5 { animation: revLocal 10s linear 0.3s infinite both; }
+    .char-drop-6 { animation: waveDrop 10s linear 0.36s infinite both; }
+    .sc-wrap-6 { animation: scLocal 10s linear 0.36s infinite both; }
+    .rev-6 { animation: revLocal 10s linear 0.36s infinite both; }
+    .char-drop-7 { animation: waveDrop 10s linear 0.42s infinite both; }
+    .sc-wrap-7 { animation: scLocal 10s linear 0.42s infinite both; }
+    .rev-7 { animation: revLocal 10s linear 0.42s infinite both; }
+    .char-drop-8 { animation: waveDrop 10s linear 0.48s infinite both; }
+    .sc-wrap-8 { animation: scLocal 10s linear 0.48s infinite both; }
+    .rev-8 { animation: revLocal 10s linear 0.48s infinite both; }
+    .char-drop-9 { animation: waveDrop 10s linear 0.54s infinite both; }
+    .sc-wrap-9 { animation: scLocal 10s linear 0.54s infinite both; }
+    .rev-9 { animation: revLocal 10s linear 0.54s infinite both; }
     @keyframes scLocal {
-      0%, 5.29%  { opacity: 1; }
-      5.3%, 85%  { opacity: 0; }
-      85.01%, 100% { opacity: 0.85; }
+      0%, 4.19%    { opacity: 1; }
+      4.2%, 92%    { opacity: 0; }
+      92.01%, 100% { opacity: 0.85; }
     }
     @keyframes revLocal {
-      0%, 5.29%  { opacity: 0; fill: #c96a33; }
-      5.3%       { opacity: 1; fill: #e78a53; }
-      8.2%, 85%  { opacity: 1; fill: #121113; }
-      85.01%, 100% { opacity: 0; }
+      0%, 4.19%    { opacity: 0; fill: #c96a33; }
+      4.2%         { opacity: 1; fill: #e78a53; }
+      6.8%, 92%    { opacity: 1; fill: #121113; }
+      92.01%, 100% { opacity: 0; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .hero-shell, .hero-pill, .hero-bio-1, .hero-bio-2, .cursor-wrap, [class^="char-drop-"] { animation: none !important; opacity: 1 !important; transform: none !important; }
+      .hero-pill, .hero-bio-1, .hero-bio-2, .cursor-wrap, [class^="char-drop-"] { animation: none !important; opacity: 1 !important; transform: none !important; }
       [class^="sc-wrap-"] { animation: none !important; opacity: 0 !important; }
       [class^="rev-"] { animation: none !important; opacity: 1 !important; fill: #121113 !important; }
       .cursor { animation: none !important; opacity: 1 !important; }
     }
   </style>
-  <g class="hero-shell">
-    <g clip-path="url(#hero_clip_light)">
-      <rect x="0" y="0" width="840" height="176" fill="#fbf9f7" />
-      <rect x="0" y="0" width="840" height="176" fill="url(#hero_glow_1_light)" />
-      <rect x="0" y="0" width="840" height="176" fill="url(#hero_glow_2_light)" />
+  <g clip-path="url(#hero_clip_light)">
+    <rect x="0" y="0" width="840" height="176" fill="#fbf9f7" />
+    <rect x="0" y="0" width="840" height="176" fill="url(#hero_glow_1_light)" />
+    <rect x="0" y="0" width="840" height="176" fill="url(#hero_glow_2_light)" />
 
-      <!-- Wave Drop + Decrypted Text: Hi, I'm Kiet -->
-      
+    <!-- Wave Drop + Decrypted Text: Hi, I'm Kiet -->
+    
     <g class="char-drop-0">
       <g class="sc-wrap-0">
         <text class="title-char cipher f0 d0" x="290" y="66">X</text>
@@ -232,21 +226,20 @@
       </g>
       <text class="title-char rev-9" x="534" y="66">t</text>
     </g>
-      <g class="cursor-wrap">
-        <rect class="cursor" x="550" y="38" width="11" height="30" rx="2" />
-      </g>
-
-      <!-- Role badge -->
-      <g class="hero-pill">
-        <rect x="294" y="82" width="252" height="24" rx="6" fill="#5f8787" fill-opacity="0.13" stroke="#5f8787" stroke-opacity="0.32" stroke-width="1" />
-        <svg x="308" y="87" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#c96a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></svg>
-        <text x="428" y="98.5" fill="#3f6363" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="0.04em" text-anchor="middle">Full-Stack Web Developer</text>
-      </g>
-
-      <!-- 2-line Bio -->
-      <text class="hero-bio-1" x="420" y="132" fill="#353237" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" text-anchor="middle">Focused on building clean, responsive, and scalable web applications.</text>
-      <text class="hero-bio-2" x="420" y="153" fill="#6b6560" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle">Passionate about modern JavaScript ecosystems, intuitive UI/UX, and real-world products.</text>
+    <g class="cursor-wrap">
+      <rect class="cursor" x="550" y="38" width="11" height="30" rx="2" />
     </g>
-    <rect x="0.5" y="0.5" width="839" height="175" rx="6" ry="6" fill="none" stroke="#dfd6cc" stroke-width="1" />
+
+    <!-- Role badge -->
+    <g class="hero-pill">
+      <rect x="294" y="82" width="252" height="24" rx="6" fill="#5f8787" fill-opacity="0.13" stroke="#5f8787" stroke-opacity="0.32" stroke-width="1" />
+      <svg x="308" y="87" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#c96a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></svg>
+      <text x="428" y="98.5" fill="#3f6363" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="0.04em" text-anchor="middle">Full-Stack Web Developer</text>
+    </g>
+
+    <!-- 2-line Bio -->
+    <text class="hero-bio-1" x="420" y="132" fill="#353237" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" text-anchor="middle">Focused on building clean, responsive, and scalable web applications.</text>
+    <text class="hero-bio-2" x="420" y="153" fill="#6b6560" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle">Passionate about modern JavaScript ecosystems, intuitive UI/UX, and real-world products.</text>
   </g>
+  <rect x="0.5" y="0.5" width="839" height="175" rx="6" ry="6" fill="none" stroke="#dfd6cc" stroke-width="1" />
 </svg>
