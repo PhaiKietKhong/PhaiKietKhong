@@ -55,6 +55,6 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PhaiKietKhong&show_icons=true&count_private=true&include_all_commits=true&bg_color=121113&title_color=e78a53&icon_color=5f8787&ring_color=e78a53&text_color=e5e1dc&border_color=322f35&border_radius=6" alt="Kiet's GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PhaiKietKhong&show_icons=true&count_private=true&bg_color=121113&title_color=e78a53&icon_color=5f8787&ring_color=e78a53&text_color=e5e1dc&border_color=322f35&border_radius=6" alt="Kiet's GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PhaiKietKhong&layout=compact&bg_color=121113&title_color=e78a53&text_color=e5e1dc&border_color=322f35&border_radius=6" alt="Kiet's Top Languages" />
 </p>
