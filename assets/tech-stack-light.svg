@@ -1,7 +1,7 @@
 <svg width="840" height="236" viewBox="0 0 840 236" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
   <defs>
     <clipPath id="table_clip_light">
-      <rect x="0.5" y="0.5" width="839" height="235" rx="12" ry="12" />
+      <rect x="0.5" y="0.5" width="839" height="235" rx="6" ry="6" />
     </clipPath>
   </defs>
 
@@ -130,5 +130,5 @@
   </svg>
   </g>
 
-  <rect x="0.5" y="0.5" width="839" height="235" rx="12" ry="12" fill="none" stroke="#dfd6cc" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="839" height="235" rx="6" ry="6" fill="none" stroke="#dfd6cc" stroke-width="1" />
 </svg>
