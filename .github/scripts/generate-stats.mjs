@@ -370,11 +370,11 @@ function buildSvg(data, theme) {
 
   const barChartIcon = `<svg x="20" y="17.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="${palette.prompt}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><line x1="18" x2="18" y1="20" y2="10"/><line x1="12" x2="12" y1="20" y2="4"/><line x1="6" x2="6" y1="20" y2="14"/></svg>`;
   const pieChartIcon = `<svg x="${rightX + 20}" y="17.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="${palette.prompt}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>`;
-  const ease = 'cubic-bezier(0.16, 1, 0.3, 1)';
-  const loop = 18;
+  const ease = 'cubic-bezier(0.22, 1, 0.36, 1)';
+  const loop = 16;
 
-  const wfCss = Array.from({ length: 10 }, (_, b) => `.wf-${b} { animation: cascadeLoop ${loop}s linear ${(1.32 + b * 0.10).toFixed(2)}s infinite both; }`).join('\n    ');
-  const lgCss = langsWithTiles.map((_, i) => `.lg-${i} { animation: cascadeLoop ${loop}s linear ${(1.45 + i * 0.18).toFixed(2)}s infinite both; }`).join('\n    ');
+  const wfCss = Array.from({ length: 10 }, (_, b) => `.wf-${b} { animation: waveDrop ${loop}s linear ${(1.20 + b * 0.09).toFixed(2)}s infinite both; }`).join('\n    ');
+  const lgCss = langsWithTiles.map((_, i) => `.lg-${i} { animation: waveDrop ${loop}s linear ${(1.35 + i * 0.16).toFixed(2)}s infinite both; }`).join('\n    ');
   const reduceList = [
     '.stats-left', '.stats-hdr', '.bar-0', '.bar-1', '.bar-2', '.bar-3', '.bar-4',
     '.langs-right', '.langs-hdr', '.lg-sum',
@@ -383,30 +383,39 @@ function buildSvg(data, theme) {
   ].join(', ');
 
   return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="stats_left_clip_${theme}">
+      <rect x="0.5" y="0.5" width="${cardW - 1}" height="${H - 1}" rx="6" ry="6" />
+    </clipPath>
+    <clipPath id="langs_right_clip_${theme}">
+      <rect x="${rightX + 0.5}" y="0.5" width="${cardW - 1}" height="${H - 1}" rx="6" ry="6" />
+    </clipPath>
+  </defs>
   <style>
-    @keyframes cardDropIn {
-      from { opacity: 0; transform: translateY(-9px); }
+    @keyframes cardFadeIn {
+      from { opacity: 0; transform: translateY(-6px); }
       to   { opacity: 1; transform: translateY(0); }
     }
-    @keyframes cascadeLoop {
-      0%     { opacity: 0; transform: translate(-8px, -11px); animation-timing-function: ${ease}; }
-      5.5%   { opacity: 1; transform: translate(0, 0); }
-      92.5%  { opacity: 1; transform: translate(0, 0); animation-timing-function: ease-in; }
-      97%    { opacity: 0; transform: translate(0, 4px); }
-      100%   { opacity: 0; transform: translate(-8px, -11px); }
+    @keyframes waveDrop {
+      0%     { opacity: 0; transform: translateY(-24px); animation-timing-function: ${ease}; }
+      3.8%   { opacity: 1; transform: translateY(2px);   animation-timing-function: ease-out; }
+      5.2%   { opacity: 1; transform: translateY(0); }
+      91%    { opacity: 1; transform: translateY(0);     animation-timing-function: ease-in; }
+      95.5%  { opacity: 0; transform: translateY(12px); }
+      100%   { opacity: 0; transform: translateY(-24px); }
     }
-    .stats-left  { animation: cardDropIn 0.85s ${ease} 0.75s both; }
-    .stats-hdr   { animation: cascadeLoop ${loop}s linear 0.95s infinite both; }
-    .bar-0       { animation: cascadeLoop ${loop}s linear 1.15s infinite both; }
-    .bar-1       { animation: cascadeLoop ${loop}s linear 1.33s infinite both; }
-    .bar-2       { animation: cascadeLoop ${loop}s linear 1.51s infinite both; }
-    .bar-3       { animation: cascadeLoop ${loop}s linear 1.69s infinite both; }
-    .bar-4       { animation: cascadeLoop ${loop}s linear 1.87s infinite both; }
-    .langs-right { animation: cardDropIn 0.85s ${ease} 0.95s both; }
-    .langs-hdr   { animation: cascadeLoop ${loop}s linear 1.15s infinite both; }
+    .stats-left  { animation: cardFadeIn 0.65s ${ease} 0.60s both; }
+    .stats-hdr   { animation: waveDrop ${loop}s linear 0.85s infinite both; }
+    .bar-0       { animation: waveDrop ${loop}s linear 1.05s infinite both; }
+    .bar-1       { animation: waveDrop ${loop}s linear 1.21s infinite both; }
+    .bar-2       { animation: waveDrop ${loop}s linear 1.37s infinite both; }
+    .bar-3       { animation: waveDrop ${loop}s linear 1.53s infinite both; }
+    .bar-4       { animation: waveDrop ${loop}s linear 1.69s infinite both; }
+    .langs-right { animation: cardFadeIn 0.65s ${ease} 0.78s both; }
+    .langs-hdr   { animation: waveDrop ${loop}s linear 1.02s infinite both; }
     ${wfCss}
     ${lgCss}
-    .lg-sum      { animation: cascadeLoop ${loop}s linear ${(1.45 + langsWithTiles.length * 0.18).toFixed(2)}s infinite both; }
+    .lg-sum      { animation: waveDrop ${loop}s linear ${(1.35 + langsWithTiles.length * 0.16).toFixed(2)}s infinite both; }
     @media (prefers-reduced-motion: reduce) {
       ${reduceList} { animation: none !important; opacity: 1 !important; transform: none !important; }
     }
@@ -414,28 +423,34 @@ function buildSvg(data, theme) {
 
   <!-- Left Card: git stats -->
   <g class="stats-left">
-    <rect x="0.5" y="0.5" width="${cardW - 1}" height="${H - 1}" rx="6" ry="6" fill="${palette.cardBg}" stroke="${palette.border}" stroke-width="1" />
-    <g class="stats-hdr">
-      ${barChartIcon}
-      <text x="44" y="30" font-family="${mono}" font-size="13.5" font-weight="700">
-        <tspan fill="${palette.prompt}">$</tspan><tspan fill="${palette.title}"> git stats</tspan>
-      </text>
+    <g clip-path="url(#stats_left_clip_${theme})">
+      <rect x="0" y="0" width="${cardW}" height="${H}" fill="${palette.cardBg}" />
+      <g class="stats-hdr">
+        ${barChartIcon}
+        <text x="44" y="30" font-family="${mono}" font-size="13.5" font-weight="700">
+          <tspan fill="${palette.prompt}">$</tspan><tspan fill="${palette.title}"> git stats</tspan>
+        </text>
+      </g>
+      ${barsSvg}
     </g>
-    ${barsSvg}
+    <rect x="0.5" y="0.5" width="${cardW - 1}" height="${H - 1}" rx="6" ry="6" fill="none" stroke="${palette.border}" stroke-width="1" />
   </g>
 
   <!-- Right Card: cloc languages -->
   <g class="langs-right">
-    <rect x="${rightX + 0.5}" y="0.5" width="${cardW - 1}" height="${H - 1}" rx="6" ry="6" fill="${palette.cardBg}" stroke="${palette.border}" stroke-width="1" />
-    <g class="langs-hdr">
-      ${pieChartIcon}
-      <text x="${rightX + 44}" y="30" font-family="${mono}" font-size="13.5" font-weight="700">
-        <tspan fill="${palette.prompt}">$</tspan><tspan fill="${palette.title}"> cloc --languages</tspan>
-      </text>
+    <g clip-path="url(#langs_right_clip_${theme})">
+      <rect x="${rightX}" y="0" width="${cardW}" height="${H}" fill="${palette.cardBg}" />
+      <g class="langs-hdr">
+        ${pieChartIcon}
+        <text x="${rightX + 44}" y="30" font-family="${mono}" font-size="13.5" font-weight="700">
+          <tspan fill="${palette.prompt}">$</tspan><tspan fill="${palette.title}"> cloc --languages</tspan>
+        </text>
+      </g>
+      ${waffleSvg}
+      ${legendItems}
+      <text class="lg-sum" x="${legendX.toFixed(1)}" y="198" fill="${palette.mutedText}" font-family="${mono}" font-size="10.5">${escapeXml(formatBytes(data.totalBytes))} &#183; ${data.reposCount} repos</text>
     </g>
-    ${waffleSvg}
-    ${legendItems}
-    <text class="lg-sum" x="${legendX.toFixed(1)}" y="198" fill="${palette.mutedText}" font-family="${mono}" font-size="10.5">${escapeXml(formatBytes(data.totalBytes))} &#183; ${data.reposCount} repos</text>
+    <rect x="${rightX + 0.5}" y="0.5" width="${cardW - 1}" height="${H - 1}" rx="6" ry="6" fill="none" stroke="${palette.border}" stroke-width="1" />
   </g>
 </svg>
 `;
@@ -450,7 +465,7 @@ function wrapSnakeCard(snakeFile, outFile, theme) {
   const prompt = isDark ? '#e78a53' : '#c96a33';
   const title = isDark ? '#f5f1ec' : '#121113';
   const mono = "'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace";
-  const ease = 'cubic-bezier(0.16, 1, 0.3, 1)';
+  const ease = 'cubic-bezier(0.22, 1, 0.36, 1)';
 
   const vbMatch = raw.match(/viewBox="([^"]+)"/);
   const vb = vbMatch ? vbMatch[1] : '-16 -32 880 192';
@@ -462,40 +477,49 @@ function wrapSnakeCard(snakeFile, outFile, theme) {
   const activityIcon = `<svg x="20" y="17.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="${prompt}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/></svg>`;
 
   const doc = `<svg width="840" height="218" viewBox="0 0 840 218" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="snk_clip_${theme}">
+      <rect x="0.5" y="0.5" width="839" height="217" rx="6" ry="6" />
+    </clipPath>
+  </defs>
   <style>
-    @keyframes snkCardDrop {
-      from { opacity: 0; transform: translateY(-9px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-    @keyframes snkHdrLoop {
-      0%     { opacity: 0; transform: translate(-8px, -10px); animation-timing-function: ${ease}; }
-      5.5%   { opacity: 1; transform: translate(0, 0); }
-      92.5%  { opacity: 1; transform: translate(0, 0); animation-timing-function: ease-in; }
-      97%    { opacity: 0; transform: translate(0, 4px); }
-      100%   { opacity: 0; transform: translate(-8px, -10px); }
-    }
-    @keyframes snkBodyDrop {
+    @keyframes snkCardIn {
       from { opacity: 0; transform: translateY(-6px); }
       to   { opacity: 1; transform: translateY(0); }
     }
-    .snk-shell { animation: snkCardDrop 0.85s ${ease} 1.15s both; }
-    .snk-hdr   { animation: snkHdrLoop 18s linear 1.35s infinite both; }
-    .snk-inner { animation: snkBodyDrop 0.90s ${ease} 1.50s both; }
+    @keyframes snkHdrWave {
+      0%     { opacity: 0; transform: translateY(-20px); animation-timing-function: ${ease}; }
+      3.8%   { opacity: 1; transform: translateY(2px);   animation-timing-function: ease-out; }
+      5.2%   { opacity: 1; transform: translateY(0); }
+      91%    { opacity: 1; transform: translateY(0);     animation-timing-function: ease-in; }
+      95.5%  { opacity: 0; transform: translateY(10px); }
+      100%   { opacity: 0; transform: translateY(-20px); }
+    }
+    @keyframes snkBodyDrop {
+      from { opacity: 0; transform: translateY(-12px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .snk-shell { animation: snkCardIn 0.65s ${ease} 0.95s both; }
+    .snk-hdr   { animation: snkHdrWave 16s linear 1.15s infinite both; }
+    .snk-inner { animation: snkBodyDrop 0.85s ${ease} 1.30s both; }
     @media (prefers-reduced-motion: reduce) {
       .snk-shell, .snk-hdr, .snk-inner { animation: none !important; opacity: 1 !important; transform: none !important; }
     }
   </style>
   <g class="snk-shell">
-    <rect x="0.5" y="0.5" width="839" height="217" rx="6" ry="6" fill="${cardBg}" stroke="${border}" stroke-width="1" />
-    <g class="snk-hdr">
-      ${activityIcon}
-      <text x="44" y="30" font-family="${mono}" font-size="13.5" font-weight="700">
-        <tspan fill="${prompt}">$</tspan><tspan fill="${title}"> git log --graph</tspan>
-      </text>
+    <g clip-path="url(#snk_clip_${theme})">
+      <rect x="0" y="0" width="840" height="218" fill="${cardBg}" />
+      <g class="snk-hdr">
+        ${activityIcon}
+        <text x="44" y="30" font-family="${mono}" font-size="13.5" font-weight="700">
+          <tspan fill="${prompt}">$</tspan><tspan fill="${title}"> git log --graph</tspan>
+        </text>
+      </g>
+      <g class="snk-inner">
+        ${nested}
+      </g>
     </g>
-    <g class="snk-inner">
-      ${nested}
-    </g>
+    <rect x="0.5" y="0.5" width="839" height="217" rx="6" ry="6" fill="none" stroke="${border}" stroke-width="1" />
   </g>
 </svg>
 `;
