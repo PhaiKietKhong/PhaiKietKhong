@@ -55,7 +55,11 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img width="54%" src="https://streak-stats.demolab.com?user=PhaiKietKhong&card_width=468&card_height=215&background=121113&border=322f35&stroke=252328&ring=e78a53&fire=e78a53&currStreakNum=f5f1ec&sideNums=f5f1ec&currStreakLabel=e78a53&sideLabels=5f8787&dates=9a958e&border_radius=6" alt="Kiet's GitHub Streak Stats" />&nbsp;&nbsp;<img width="43%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PhaiKietKhong&layout=donut&card_width=323&bg_color=121113&title_color=e78a53&text_color=e5e1dc&border_color=322f35&border_radius=6" alt="Kiet's Top Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PhaiKietKhong/PhaiKietKhong/output/git-stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PhaiKietKhong/PhaiKietKhong/output/git-stats-light.svg" />
+    <img src="https://raw.githubusercontent.com/PhaiKietKhong/PhaiKietKhong/output/git-stats-dark.svg" width="100%" alt="Git Stats & Languages" />
+  </picture>
 </p>
 
 <p align="center">
