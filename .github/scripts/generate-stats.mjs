@@ -371,10 +371,10 @@ function buildSvg(data, theme) {
   const barChartIcon = `<svg x="20" y="17.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="${palette.prompt}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><line x1="18" x2="18" y1="20" y2="10"/><line x1="12" x2="12" y1="20" y2="4"/><line x1="6" x2="6" y1="20" y2="14"/></svg>`;
   const pieChartIcon = `<svg x="${rightX + 20}" y="17.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="${palette.prompt}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>`;
   const ease = 'cubic-bezier(0.22, 1, 0.36, 1)';
-  const loop = 16;
+  const loop = 9;
 
-  const wfCss = Array.from({ length: 10 }, (_, b) => `.wf-${b} { animation: waveDrop ${loop}s linear ${(1.20 + b * 0.09).toFixed(2)}s infinite both; }`).join('\n    ');
-  const lgCss = langsWithTiles.map((_, i) => `.lg-${i} { animation: waveDrop ${loop}s linear ${(1.35 + i * 0.16).toFixed(2)}s infinite both; }`).join('\n    ');
+  const wfCss = Array.from({ length: 10 }, (_, b) => `.wf-${b} { animation: waveDrop ${loop}s linear ${(0.62 + b * 0.055).toFixed(3)}s infinite both; }`).join('\n    ');
+  const lgCss = langsWithTiles.map((_, i) => `.lg-${i} { animation: waveDrop ${loop}s linear ${(0.72 + i * 0.09).toFixed(2)}s infinite both; }`).join('\n    ');
   const reduceList = [
     '.stats-left', '.stats-hdr', '.bar-0', '.bar-1', '.bar-2', '.bar-3', '.bar-4',
     '.langs-right', '.langs-hdr', '.lg-sum',
@@ -397,25 +397,25 @@ function buildSvg(data, theme) {
       to   { opacity: 1; transform: translateY(0); }
     }
     @keyframes waveDrop {
-      0%     { opacity: 0; transform: translateY(-24px); animation-timing-function: ${ease}; }
-      3.8%   { opacity: 1; transform: translateY(2px);   animation-timing-function: ease-out; }
-      5.2%   { opacity: 1; transform: translateY(0); }
-      91%    { opacity: 1; transform: translateY(0);     animation-timing-function: ease-in; }
-      95.5%  { opacity: 0; transform: translateY(12px); }
-      100%   { opacity: 0; transform: translateY(-24px); }
+      0%     { opacity: 0; transform: translateY(-28px); animation-timing-function: ${ease}; }
+      4.2%   { opacity: 1; transform: translateY(3px);   animation-timing-function: ease-out; }
+      5.8%   { opacity: 1; transform: translateY(0); }
+      85%    { opacity: 1; transform: translateY(0);     animation-timing-function: ease-in; }
+      91%    { opacity: 0; transform: translateY(16px); }
+      100%   { opacity: 0; transform: translateY(-28px); }
     }
-    .stats-left  { animation: cardFadeIn 0.65s ${ease} 0.60s both; }
-    .stats-hdr   { animation: waveDrop ${loop}s linear 0.85s infinite both; }
-    .bar-0       { animation: waveDrop ${loop}s linear 1.05s infinite both; }
-    .bar-1       { animation: waveDrop ${loop}s linear 1.21s infinite both; }
-    .bar-2       { animation: waveDrop ${loop}s linear 1.37s infinite both; }
-    .bar-3       { animation: waveDrop ${loop}s linear 1.53s infinite both; }
-    .bar-4       { animation: waveDrop ${loop}s linear 1.69s infinite both; }
-    .langs-right { animation: cardFadeIn 0.65s ${ease} 0.78s both; }
-    .langs-hdr   { animation: waveDrop ${loop}s linear 1.02s infinite both; }
+    .stats-left  { animation: cardFadeIn 0.45s ${ease} 0.32s both; }
+    .stats-hdr   { animation: waveDrop ${loop}s linear 0.44s infinite both; }
+    .bar-0       { animation: waveDrop ${loop}s linear 0.54s infinite both; }
+    .bar-1       { animation: waveDrop ${loop}s linear 0.63s infinite both; }
+    .bar-2       { animation: waveDrop ${loop}s linear 0.72s infinite both; }
+    .bar-3       { animation: waveDrop ${loop}s linear 0.81s infinite both; }
+    .bar-4       { animation: waveDrop ${loop}s linear 0.90s infinite both; }
+    .langs-right { animation: cardFadeIn 0.45s ${ease} 0.42s both; }
+    .langs-hdr   { animation: waveDrop ${loop}s linear 0.54s infinite both; }
     ${wfCss}
     ${lgCss}
-    .lg-sum      { animation: waveDrop ${loop}s linear ${(1.35 + langsWithTiles.length * 0.16).toFixed(2)}s infinite both; }
+    .lg-sum      { animation: waveDrop ${loop}s linear ${(0.72 + langsWithTiles.length * 0.09).toFixed(2)}s infinite both; }
     @media (prefers-reduced-motion: reduce) {
       ${reduceList} { animation: none !important; opacity: 1 !important; transform: none !important; }
     }
@@ -488,20 +488,20 @@ function wrapSnakeCard(snakeFile, outFile, theme) {
       to   { opacity: 1; transform: translateY(0); }
     }
     @keyframes snkHdrWave {
-      0%     { opacity: 0; transform: translateY(-20px); animation-timing-function: ${ease}; }
-      3.8%   { opacity: 1; transform: translateY(2px);   animation-timing-function: ease-out; }
-      5.2%   { opacity: 1; transform: translateY(0); }
-      91%    { opacity: 1; transform: translateY(0);     animation-timing-function: ease-in; }
-      95.5%  { opacity: 0; transform: translateY(10px); }
-      100%   { opacity: 0; transform: translateY(-20px); }
+      0%     { opacity: 0; transform: translateY(-24px); animation-timing-function: ${ease}; }
+      4.2%   { opacity: 1; transform: translateY(3px);   animation-timing-function: ease-out; }
+      5.8%   { opacity: 1; transform: translateY(0); }
+      85%    { opacity: 1; transform: translateY(0);     animation-timing-function: ease-in; }
+      91%    { opacity: 0; transform: translateY(14px); }
+      100%   { opacity: 0; transform: translateY(-24px); }
     }
     @keyframes snkBodyDrop {
-      from { opacity: 0; transform: translateY(-12px); }
+      from { opacity: 0; transform: translateY(-14px); }
       to   { opacity: 1; transform: translateY(0); }
     }
-    .snk-shell { animation: snkCardIn 0.65s ${ease} 0.95s both; }
-    .snk-hdr   { animation: snkHdrWave 16s linear 1.15s infinite both; }
-    .snk-inner { animation: snkBodyDrop 0.85s ${ease} 1.30s both; }
+    .snk-shell { animation: snkCardIn 0.45s ${ease} 0.52s both; }
+    .snk-hdr   { animation: snkHdrWave 9s linear 0.64s infinite both; }
+    .snk-inner { animation: snkBodyDrop 0.65s ${ease} 0.72s both; }
     @media (prefers-reduced-motion: reduce) {
       .snk-shell, .snk-hdr, .snk-inner { animation: none !important; opacity: 1 !important; transform: none !important; }
     }
