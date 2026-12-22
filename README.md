@@ -9,16 +9,9 @@
   </picture>
 </p>
 
-<!-- Social Links (Update the placeholder URLs below with your own links) -->
+<!-- Social Links -->
 <p>
-  <a href="https://linkedin.com/in/your-linkedin" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/social-linkedin-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/social-linkedin-light.svg" />
-      <img src="./assets/social-linkedin-dark.svg" alt="LinkedIn" />
-    </picture>
-  </a>&nbsp;
-  <a href="mailto:your.email@example.com">
+  <a href="mailto:vuluukiet24062004@gmail.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/social-email-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/social-email-light.svg" />
@@ -32,7 +25,7 @@
       <img src="./assets/social-portfolio-dark.svg" alt="Portfolio" />
     </picture>
   </a>&nbsp;
-  <a href="https://facebook.com/your-profile" target="_blank">
+  <a href="https://www.facebook.com/vuluu.kiet" target="_blank">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/social-facebook-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/social-facebook-light.svg" />
