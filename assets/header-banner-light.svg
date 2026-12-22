@@ -1,41 +1,20 @@
-<svg width="840" height="140" viewBox="0 0 840 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="840" height="176" viewBox="0 0 840 176" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <!-- Soft edge-free ambient glows that dissolve cleanly into GitHub's background -->
-    <radialGradient id="glow_primary_light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(330 68) scale(250 62)">
-      <stop offset="0%" stop-color="#e78a53" stop-opacity="0.14" />
-      <stop offset="65%" stop-color="#e78a53" stop-opacity="0.04" />
+    <clipPath id="hero_clip_light">
+      <rect x="0.5" y="0.5" width="839" height="175" rx="6" ry="6" />
+    </clipPath>
+    <radialGradient id="hero_glow_1_light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 28) scale(300 110)">
+      <stop offset="0%" stop-color="#e78a53" stop-opacity="0.09" />
       <stop offset="100%" stop-color="#e78a53" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="glow_secondary_light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(520 74) scale(250 62)">
-      <stop offset="0%" stop-color="#5f8787" stop-opacity="0.14" />
-      <stop offset="65%" stop-color="#5f8787" stop-opacity="0.04" />
+    <radialGradient id="hero_glow_2_light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(680 148) scale(300 110)">
+      <stop offset="0%" stop-color="#5f8787" stop-opacity="0.09" />
       <stop offset="100%" stop-color="#5f8787" stop-opacity="0" />
     </radialGradient>
-    <linearGradient id="accent_line_light" x1="160" y1="0" x2="680" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#e78a53" stop-opacity="0" />
-      <stop offset="30%" stop-color="#e78a53" stop-opacity="0.35" />
-      <stop offset="70%" stop-color="#5f8787" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#5f8787" stop-opacity="0" />
-    </linearGradient>
   </defs>
-
   <style>
-    .title-char {
-      font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 40px;
-      font-weight: 700;
-      text-anchor: middle;
-    }
-    .cipher { fill: #d46e36; opacity: 0; }
-    .revealed { fill: #121113; opacity: 0; }
-    .subtitle {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;
-      font-size: 15px;
-      font-weight: 600;
-      fill: #3f6363;
-      letter-spacing: 0.06em;
-      text-anchor: middle;
-    }
+    .title-char { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 38px; font-weight: 700; text-anchor: middle; }
+    .cipher { fill: #c96a33; opacity: 0; }
     .f0 { animation: tick0 0.36s steps(1, end) infinite; }
     .f1 { animation: tick1 0.36s steps(1, end) infinite; }
     .f2 { animation: tick2 0.36s steps(1, end) infinite; }
@@ -58,170 +37,170 @@
     .d7 { animation-delay: -0.29s; }
     .d8 { animation-delay: -0.13s; }
     .d9 { animation-delay: -0.23s; }
+    .cursor { fill: #c96a33; animation: blink 1.1s steps(1, end) infinite; }
+    @keyframes blink { 0%, 50% { opacity: 0.95; } 50.01%, 100% { opacity: 0; } }
     .sc-wrap-0 { animation: hideSc0 7.5s linear infinite; }
     @keyframes hideSc0 { 0%, 4.99% { opacity: 1; } 5%, 91.99% { opacity: 0; } 92%, 100% { opacity: 1; } }
     .rev-0 { animation: showRev0 7.5s linear infinite; }
-    @keyframes showRev0 { 0%, 4.99% { opacity: 0; fill: #d46e36; } 5% { opacity: 1; fill: #e78a53; } 7.2%, 91.99% { opacity: 1; fill: #121113; } 92%, 100% { opacity: 0; } }
+    @keyframes showRev0 { 0%, 4.99% { opacity: 0; fill: #c96a33; } 5% { opacity: 1; fill: #e78a53; } 7.2%, 91.99% { opacity: 1; fill: #121113; } 92%, 100% { opacity: 0; } }
     .sc-wrap-1 { animation: hideSc1 7.5s linear infinite; }
     @keyframes hideSc1 { 0%, 7.99% { opacity: 1; } 8%, 92.39% { opacity: 0; } 92.4%, 100% { opacity: 1; } }
     .rev-1 { animation: showRev1 7.5s linear infinite; }
-    @keyframes showRev1 { 0%, 7.99% { opacity: 0; fill: #d46e36; } 8% { opacity: 1; fill: #e78a53; } 10.2%, 92.39% { opacity: 1; fill: #121113; } 92.4%, 100% { opacity: 0; } }
+    @keyframes showRev1 { 0%, 7.99% { opacity: 0; fill: #c96a33; } 8% { opacity: 1; fill: #e78a53; } 10.2%, 92.39% { opacity: 1; fill: #121113; } 92.4%, 100% { opacity: 0; } }
     .sc-wrap-2 { animation: hideSc2 7.5s linear infinite; }
     @keyframes hideSc2 { 0%, 10.99% { opacity: 1; } 11%, 92.79% { opacity: 0; } 92.8%, 100% { opacity: 1; } }
     .rev-2 { animation: showRev2 7.5s linear infinite; }
-    @keyframes showRev2 { 0%, 10.99% { opacity: 0; fill: #d46e36; } 11% { opacity: 1; fill: #e78a53; } 13.2%, 92.79% { opacity: 1; fill: #121113; } 92.8%, 100% { opacity: 0; } }
+    @keyframes showRev2 { 0%, 10.99% { opacity: 0; fill: #c96a33; } 11% { opacity: 1; fill: #e78a53; } 13.2%, 92.79% { opacity: 1; fill: #121113; } 92.8%, 100% { opacity: 0; } }
     .sc-wrap-3 { animation: hideSc3 7.5s linear infinite; }
     @keyframes hideSc3 { 0%, 13.99% { opacity: 1; } 14%, 93.19% { opacity: 0; } 93.2%, 100% { opacity: 1; } }
     .rev-3 { animation: showRev3 7.5s linear infinite; }
-    @keyframes showRev3 { 0%, 13.99% { opacity: 0; fill: #d46e36; } 14% { opacity: 1; fill: #e78a53; } 16.2%, 93.19% { opacity: 1; fill: #121113; } 93.2%, 100% { opacity: 0; } }
+    @keyframes showRev3 { 0%, 13.99% { opacity: 0; fill: #c96a33; } 14% { opacity: 1; fill: #e78a53; } 16.2%, 93.19% { opacity: 1; fill: #121113; } 93.2%, 100% { opacity: 0; } }
     .sc-wrap-4 { animation: hideSc4 7.5s linear infinite; }
     @keyframes hideSc4 { 0%, 16.99% { opacity: 1; } 17%, 93.59% { opacity: 0; } 93.6%, 100% { opacity: 1; } }
     .rev-4 { animation: showRev4 7.5s linear infinite; }
-    @keyframes showRev4 { 0%, 16.99% { opacity: 0; fill: #d46e36; } 17% { opacity: 1; fill: #e78a53; } 19.2%, 93.59% { opacity: 1; fill: #121113; } 93.6%, 100% { opacity: 0; } }
+    @keyframes showRev4 { 0%, 16.99% { opacity: 0; fill: #c96a33; } 17% { opacity: 1; fill: #e78a53; } 19.2%, 93.59% { opacity: 1; fill: #121113; } 93.6%, 100% { opacity: 0; } }
     .sc-wrap-5 { animation: hideSc5 7.5s linear infinite; }
     @keyframes hideSc5 { 0%, 19.99% { opacity: 1; } 20%, 93.99% { opacity: 0; } 94%, 100% { opacity: 1; } }
     .rev-5 { animation: showRev5 7.5s linear infinite; }
-    @keyframes showRev5 { 0%, 19.99% { opacity: 0; fill: #d46e36; } 20% { opacity: 1; fill: #e78a53; } 22.2%, 93.99% { opacity: 1; fill: #121113; } 94%, 100% { opacity: 0; } }
+    @keyframes showRev5 { 0%, 19.99% { opacity: 0; fill: #c96a33; } 20% { opacity: 1; fill: #e78a53; } 22.2%, 93.99% { opacity: 1; fill: #121113; } 94%, 100% { opacity: 0; } }
     .sc-wrap-6 { animation: hideSc6 7.5s linear infinite; }
     @keyframes hideSc6 { 0%, 22.99% { opacity: 1; } 23%, 94.39% { opacity: 0; } 94.4%, 100% { opacity: 1; } }
     .rev-6 { animation: showRev6 7.5s linear infinite; }
-    @keyframes showRev6 { 0%, 22.99% { opacity: 0; fill: #d46e36; } 23% { opacity: 1; fill: #e78a53; } 25.2%, 94.39% { opacity: 1; fill: #121113; } 94.4%, 100% { opacity: 0; } }
+    @keyframes showRev6 { 0%, 22.99% { opacity: 0; fill: #c96a33; } 23% { opacity: 1; fill: #e78a53; } 25.2%, 94.39% { opacity: 1; fill: #121113; } 94.4%, 100% { opacity: 0; } }
     .sc-wrap-7 { animation: hideSc7 7.5s linear infinite; }
     @keyframes hideSc7 { 0%, 25.99% { opacity: 1; } 26%, 94.79% { opacity: 0; } 94.8%, 100% { opacity: 1; } }
     .rev-7 { animation: showRev7 7.5s linear infinite; }
-    @keyframes showRev7 { 0%, 25.99% { opacity: 0; fill: #d46e36; } 26% { opacity: 1; fill: #e78a53; } 28.2%, 94.79% { opacity: 1; fill: #121113; } 94.8%, 100% { opacity: 0; } }
+    @keyframes showRev7 { 0%, 25.99% { opacity: 0; fill: #c96a33; } 26% { opacity: 1; fill: #e78a53; } 28.2%, 94.79% { opacity: 1; fill: #121113; } 94.8%, 100% { opacity: 0; } }
     .sc-wrap-8 { animation: hideSc8 7.5s linear infinite; }
     @keyframes hideSc8 { 0%, 28.99% { opacity: 1; } 29%, 95.19% { opacity: 0; } 95.2%, 100% { opacity: 1; } }
     .rev-8 { animation: showRev8 7.5s linear infinite; }
-    @keyframes showRev8 { 0%, 28.99% { opacity: 0; fill: #d46e36; } 29% { opacity: 1; fill: #e78a53; } 31.2%, 95.19% { opacity: 1; fill: #121113; } 95.2%, 100% { opacity: 0; } }
+    @keyframes showRev8 { 0%, 28.99% { opacity: 0; fill: #c96a33; } 29% { opacity: 1; fill: #e78a53; } 31.2%, 95.19% { opacity: 1; fill: #121113; } 95.2%, 100% { opacity: 0; } }
     .sc-wrap-9 { animation: hideSc9 7.5s linear infinite; }
     @keyframes hideSc9 { 0%, 31.99% { opacity: 1; } 32%, 95.59% { opacity: 0; } 95.6%, 100% { opacity: 1; } }
     .rev-9 { animation: showRev9 7.5s linear infinite; }
-    @keyframes showRev9 { 0%, 31.99% { opacity: 0; fill: #d46e36; } 32% { opacity: 1; fill: #e78a53; } 34.2%, 95.59% { opacity: 1; fill: #121113; } 95.6%, 100% { opacity: 0; } }
-    .wave-hand {
-      font-size: 36px;
-      text-anchor: middle;
-      transform-box: fill-box;
-      transform-origin: 70% 70%;
-      animation: waveShow 7.5s ease-in-out infinite;
-    }
-    @keyframes waveShow {
-      0%, 31%   { opacity: 0; transform: rotate(0deg) scale(0.8); }
-      35%       { opacity: 1; transform: rotate(16deg) scale(1); }
-      39%       { opacity: 1; transform: rotate(-10deg); }
-      43%       { opacity: 1; transform: rotate(14deg); }
-      47%       { opacity: 1; transform: rotate(-6deg); }
-      51%, 90%  { opacity: 1; transform: rotate(0deg); }
-      93%, 100% { opacity: 0; transform: rotate(0deg) scale(0.85); }
-    }
+    @keyframes showRev9 { 0%, 31.99% { opacity: 0; fill: #c96a33; } 32% { opacity: 1; fill: #e78a53; } 34.2%, 95.59% { opacity: 1; fill: #121113; } 95.6%, 100% { opacity: 0; } }
     @media (prefers-reduced-motion: reduce) {
       [class^="sc-wrap-"] { animation: none !important; opacity: 0 !important; }
       [class^="rev-"] { animation: none !important; opacity: 1 !important; fill: #121113 !important; }
-      .wave-hand { animation: none !important; opacity: 1 !important; }
+      .cursor { animation: none !important; opacity: 1 !important; }
     }
   </style>
+  <g clip-path="url(#hero_clip_light)">
+    <rect x="0" y="0" width="840" height="176" fill="#fbf9f7" />
+    <rect x="0" y="0" width="840" height="176" fill="url(#hero_glow_1_light)" />
+    <rect x="0" y="0" width="840" height="176" fill="url(#hero_glow_2_light)" />
 
-  <!-- Seamless transparent canvas with soft ambient aura -->
-  <ellipse cx="330" cy="68" rx="250" ry="62" fill="url(#glow_primary_light)" />
-  <ellipse cx="520" cy="74" rx="250" ry="62" fill="url(#glow_secondary_light)" />
-
-  <!-- Decrypted Text: Hi, I'm Kiet -->
+    <!-- Decrypted Text: Hi, I'm Kiet -->
+    
     <g class="sc-wrap-0">
-      <text class="title-char cipher f0 d0" x="282" y="68">X</text>
-      <text class="title-char cipher f1 d0" x="282" y="68">#</text>
-      <text class="title-char cipher f2 d0" x="282" y="68">7</text>
-      <text class="title-char cipher f3 d0" x="282" y="68">%</text>
-      <text class="title-char cipher f4 d0" x="282" y="68">K</text>
-      <text class="title-char cipher f5 d0" x="282" y="68">@</text>
+      <text class="title-char cipher f0 d0" x="290" y="66">X</text>
+      <text class="title-char cipher f1 d0" x="290" y="66">#</text>
+      <text class="title-char cipher f2 d0" x="290" y="66">7</text>
+      <text class="title-char cipher f3 d0" x="290" y="66">%</text>
+      <text class="title-char cipher f4 d0" x="290" y="66">K</text>
+      <text class="title-char cipher f5 d0" x="290" y="66">@</text>
     </g>
-    <text class="title-char rev-0" x="282" y="68">H</text>
+    <text class="title-char rev-0" x="290" y="66">H</text>
+
     <g class="sc-wrap-1">
-      <text class="title-char cipher f0 d1" x="306" y="68">0</text>
-      <text class="title-char cipher f1 d1" x="306" y="68">!</text>
-      <text class="title-char cipher f2 d1" x="306" y="68">q</text>
-      <text class="title-char cipher f3 d1" x="306" y="68">=</text>
-      <text class="title-char cipher f4 d1" x="306" y="68">9</text>
-      <text class="title-char cipher f5 d1" x="306" y="68">?</text>
+      <text class="title-char cipher f0 d1" x="314" y="66">0</text>
+      <text class="title-char cipher f1 d1" x="314" y="66">!</text>
+      <text class="title-char cipher f2 d1" x="314" y="66">q</text>
+      <text class="title-char cipher f3 d1" x="314" y="66">=</text>
+      <text class="title-char cipher f4 d1" x="314" y="66">9</text>
+      <text class="title-char cipher f5 d1" x="314" y="66">?</text>
     </g>
-    <text class="title-char rev-1" x="306" y="68">i</text>
+    <text class="title-char rev-1" x="314" y="66">i</text>
+
     <g class="sc-wrap-2">
-      <text class="title-char cipher f0 d2" x="330" y="68">*</text>
-      <text class="title-char cipher f1 d2" x="330" y="68">4</text>
-      <text class="title-char cipher f2 d2" x="330" y="68">Z</text>
-      <text class="title-char cipher f3 d2" x="330" y="68">+</text>
-      <text class="title-char cipher f4 d2" x="330" y="68">~</text>
-      <text class="title-char cipher f5 d2" x="330" y="68">/</text>
+      <text class="title-char cipher f0 d2" x="338" y="66">*</text>
+      <text class="title-char cipher f1 d2" x="338" y="66">4</text>
+      <text class="title-char cipher f2 d2" x="338" y="66">Z</text>
+      <text class="title-char cipher f3 d2" x="338" y="66">+</text>
+      <text class="title-char cipher f4 d2" x="338" y="66">~</text>
+      <text class="title-char cipher f5 d2" x="338" y="66">/</text>
     </g>
-    <text class="title-char rev-2" x="330" y="68">,</text>
+    <text class="title-char rev-2" x="338" y="66">,</text>
+
     <g class="sc-wrap-3">
-      <text class="title-char cipher f0 d3" x="368" y="68">M</text>
-      <text class="title-char cipher f1 d3" x="368" y="68">8</text>
-      <text class="title-char cipher f2 d3" x="368" y="68">@</text>
-      <text class="title-char cipher f3 d3" x="368" y="68">$</text>
-      <text class="title-char cipher f4 d3" x="368" y="68">v</text>
-      <text class="title-char cipher f5 d3" x="368" y="68">#</text>
+      <text class="title-char cipher f0 d3" x="376" y="66">M</text>
+      <text class="title-char cipher f1 d3" x="376" y="66">8</text>
+      <text class="title-char cipher f2 d3" x="376" y="66">@</text>
+      <text class="title-char cipher f3 d3" x="376" y="66">$</text>
+      <text class="title-char cipher f4 d3" x="376" y="66">v</text>
+      <text class="title-char cipher f5 d3" x="376" y="66">#</text>
     </g>
-    <text class="title-char rev-3" x="368" y="68">I</text>
+    <text class="title-char rev-3" x="376" y="66">I</text>
+
     <g class="sc-wrap-4">
-      <text class="title-char cipher f0 d4" x="392" y="68">2</text>
-      <text class="title-char cipher f1 d4" x="392" y="68">%</text>
-      <text class="title-char cipher f2 d4" x="392" y="68">R</text>
-      <text class="title-char cipher f3 d4" x="392" y="68">?</text>
-      <text class="title-char cipher f4 d4" x="392" y="68">!</text>
-      <text class="title-char cipher f5 d4" x="392" y="68">6</text>
+      <text class="title-char cipher f0 d4" x="400" y="66">2</text>
+      <text class="title-char cipher f1 d4" x="400" y="66">%</text>
+      <text class="title-char cipher f2 d4" x="400" y="66">R</text>
+      <text class="title-char cipher f3 d4" x="400" y="66">?</text>
+      <text class="title-char cipher f4 d4" x="400" y="66">!</text>
+      <text class="title-char cipher f5 d4" x="400" y="66">6</text>
     </g>
-    <text class="title-char rev-4" x="392" y="68">'</text>
+    <text class="title-char rev-4" x="400" y="66">'</text>
+
     <g class="sc-wrap-5">
-      <text class="title-char cipher f0 d5" x="416" y="68">W</text>
-      <text class="title-char cipher f1 d5" x="416" y="68">&amp;</text>
-      <text class="title-char cipher f2 d5" x="416" y="68">3</text>
-      <text class="title-char cipher f3 d5" x="416" y="68">^</text>
-      <text class="title-char cipher f4 d5" x="416" y="68">p</text>
-      <text class="title-char cipher f5 d5" x="416" y="68">=</text>
+      <text class="title-char cipher f0 d5" x="424" y="66">W</text>
+      <text class="title-char cipher f1 d5" x="424" y="66">&amp;</text>
+      <text class="title-char cipher f2 d5" x="424" y="66">3</text>
+      <text class="title-char cipher f3 d5" x="424" y="66">^</text>
+      <text class="title-char cipher f4 d5" x="424" y="66">p</text>
+      <text class="title-char cipher f5 d5" x="424" y="66">=</text>
     </g>
-    <text class="title-char rev-5" x="416" y="68">m</text>
+    <text class="title-char rev-5" x="424" y="66">m</text>
+
     <g class="sc-wrap-6">
-      <text class="title-char cipher f0 d6" x="454" y="68">#</text>
-      <text class="title-char cipher f1 d6" x="454" y="68">9</text>
-      <text class="title-char cipher f2 d6" x="454" y="68">V</text>
-      <text class="title-char cipher f3 d6" x="454" y="68">@</text>
-      <text class="title-char cipher f4 d6" x="454" y="68">5</text>
-      <text class="title-char cipher f5 d6" x="454" y="68">*</text>
+      <text class="title-char cipher f0 d6" x="462" y="66">#</text>
+      <text class="title-char cipher f1 d6" x="462" y="66">9</text>
+      <text class="title-char cipher f2 d6" x="462" y="66">V</text>
+      <text class="title-char cipher f3 d6" x="462" y="66">@</text>
+      <text class="title-char cipher f4 d6" x="462" y="66">5</text>
+      <text class="title-char cipher f5 d6" x="462" y="66">*</text>
     </g>
-    <text class="title-char rev-6" x="454" y="68">K</text>
+    <text class="title-char rev-6" x="462" y="66">K</text>
+
     <g class="sc-wrap-7">
-      <text class="title-char cipher f0 d7" x="478" y="68">7</text>
-      <text class="title-char cipher f1 d7" x="478" y="68">!</text>
-      <text class="title-char cipher f2 d7" x="478" y="68">k</text>
-      <text class="title-char cipher f3 d7" x="478" y="68">$</text>
-      <text class="title-char cipher f4 d7" x="478" y="68">1</text>
-      <text class="title-char cipher f5 d7" x="478" y="68">?</text>
+      <text class="title-char cipher f0 d7" x="486" y="66">7</text>
+      <text class="title-char cipher f1 d7" x="486" y="66">!</text>
+      <text class="title-char cipher f2 d7" x="486" y="66">k</text>
+      <text class="title-char cipher f3 d7" x="486" y="66">$</text>
+      <text class="title-char cipher f4 d7" x="486" y="66">1</text>
+      <text class="title-char cipher f5 d7" x="486" y="66">?</text>
     </g>
-    <text class="title-char rev-7" x="478" y="68">i</text>
+    <text class="title-char rev-7" x="486" y="66">i</text>
+
     <g class="sc-wrap-8">
-      <text class="title-char cipher f0 d8" x="502" y="68">%</text>
-      <text class="title-char cipher f1 d8" x="502" y="68">Q</text>
-      <text class="title-char cipher f2 d8" x="502" y="68">6</text>
-      <text class="title-char cipher f3 d8" x="502" y="68">=</text>
-      <text class="title-char cipher f4 d8" x="502" y="68">x</text>
-      <text class="title-char cipher f5 d8" x="502" y="68">#</text>
+      <text class="title-char cipher f0 d8" x="510" y="66">%</text>
+      <text class="title-char cipher f1 d8" x="510" y="66">Q</text>
+      <text class="title-char cipher f2 d8" x="510" y="66">6</text>
+      <text class="title-char cipher f3 d8" x="510" y="66">=</text>
+      <text class="title-char cipher f4 d8" x="510" y="66">x</text>
+      <text class="title-char cipher f5 d8" x="510" y="66">#</text>
     </g>
-    <text class="title-char rev-8" x="502" y="68">e</text>
+    <text class="title-char rev-8" x="510" y="66">e</text>
+
     <g class="sc-wrap-9">
-      <text class="title-char cipher f0 d9" x="526" y="68">4</text>
-      <text class="title-char cipher f1 d9" x="526" y="68">@</text>
-      <text class="title-char cipher f2 d9" x="526" y="68">N</text>
-      <text class="title-char cipher f3 d9" x="526" y="68">+</text>
-      <text class="title-char cipher f4 d9" x="526" y="68">8</text>
-      <text class="title-char cipher f5 d9" x="526" y="68">!</text>
+      <text class="title-char cipher f0 d9" x="534" y="66">4</text>
+      <text class="title-char cipher f1 d9" x="534" y="66">@</text>
+      <text class="title-char cipher f2 d9" x="534" y="66">N</text>
+      <text class="title-char cipher f3 d9" x="534" y="66">+</text>
+      <text class="title-char cipher f4 d9" x="534" y="66">8</text>
+      <text class="title-char cipher f5 d9" x="534" y="66">!</text>
     </g>
-    <text class="title-char rev-9" x="526" y="68">t</text>
-  <text class="wave-hand" x="556" y="67">&#x1F44B;</text>
+    <text class="title-char rev-9" x="534" y="66">t</text>
+    <rect class="cursor" x="550" y="38" width="11" height="30" rx="2" />
 
-  <!-- Subtitle pill -->
-  <rect x="298" y="90" width="244" height="24" rx="6" fill="#5f8787" fill-opacity="0.12" stroke="#5f8787" stroke-opacity="0.32" stroke-width="1" />
-  <text class="subtitle" x="420" y="107">Full-Stack Web Developer</text>
+    <!-- Role badge with Lucide terminal icon -->
+    <rect x="294" y="82" width="252" height="24" rx="6" fill="#5f8787" fill-opacity="0.13" stroke="#5f8787" stroke-opacity="0.32" stroke-width="1" />
+    <svg x="308" y="87" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#c96a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></svg>
+    <text x="428" y="98.5" fill="#3f6363" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="0.04em" text-anchor="middle">Full-Stack Web Developer</text>
 
-  <!-- Subtle fading horizon divider -->
-  <rect x="160" y="132" width="520" height="1.5" rx="0.75" fill="url(#accent_line_light)" />
+    <!-- 2-line Bio -->
+    <text x="420" y="132" fill="#353237" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" text-anchor="middle">Focused on building clean, responsive, and scalable web applications.</text>
+    <text x="420" y="153" fill="#6b6560" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle">Passionate about modern JavaScript ecosystems, intuitive UI/UX, and real-world products.</text>
+  </g>
+  <rect x="0.5" y="0.5" width="839" height="175" rx="6" ry="6" fill="none" stroke="#dfd6cc" stroke-width="1" />
 </svg>

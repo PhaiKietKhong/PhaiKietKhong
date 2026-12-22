@@ -361,26 +361,60 @@ function buildSvg(data, theme) {
     .join('\n');
 
   const summaryText = `${formatBytes(data.totalBytes)} · ${data.reposCount} repos`;
+  const barChartIcon = `<svg x="20" y="17.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="${palette.prompt}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><line x1="18" x2="18" y1="20" y2="10"/><line x1="12" x2="12" y1="20" y2="4"/><line x1="6" x2="6" y1="20" y2="14"/></svg>`;
+  const pieChartIcon = `<svg x="${rightX + 20}" y="17.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="${palette.prompt}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>`;
 
   return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" fill="none" xmlns="http://www.w3.org/2000/svg">
   <!-- Left Card: git stats -->
   <rect x="0.5" y="0.5" width="${cardW - 1}" height="${H - 1}" rx="6" ry="6" fill="${palette.cardBg}" stroke="${palette.border}" stroke-width="1" />
-  <text x="20" y="30" font-family="${mono}" font-size="13.5" font-weight="700">
+  ${barChartIcon}
+  <text x="44" y="30" font-family="${mono}" font-size="13.5" font-weight="700">
     <tspan fill="${palette.prompt}">$</tspan><tspan fill="${palette.title}"> git stats</tspan>
   </text>
   ${barsSvg}
 
   <!-- Right Card: cloc languages -->
   <rect x="${rightX + 0.5}" y="0.5" width="${cardW - 1}" height="${H - 1}" rx="6" ry="6" fill="${palette.cardBg}" stroke="${palette.border}" stroke-width="1" />
-  <text x="${rightX + 20}" y="30" font-family="${mono}" font-size="13.5" font-weight="700">
+  ${pieChartIcon}
+  <text x="${rightX + 44}" y="30" font-family="${mono}" font-size="13.5" font-weight="700">
     <tspan fill="${palette.prompt}">$</tspan><tspan fill="${palette.title}"> cloc --languages</tspan>
   </text>
   ${waffleCells.join('\n  ')}
   ${legendItems}
-  <line x1="${legendX.toFixed(1)}" y1="184" x2="${legendRightX}" y2="184" stroke="${palette.border}" stroke-width="1" />
-  <text x="${legendX.toFixed(1)}" y="201" fill="${palette.mutedText}" font-family="${mono}" font-size="10.5">${escapeXml(formatBytes(data.totalBytes))} &#183; ${data.reposCount} repos</text>
+  <text x="${legendX.toFixed(1)}" y="198" fill="${palette.mutedText}" font-family="${mono}" font-size="10.5">${escapeXml(formatBytes(data.totalBytes))} &#183; ${data.reposCount} repos</text>
 </svg>
 `;
+}
+
+function wrapSnakeCard(snakeFile, outFile, theme) {
+  if (!fs.existsSync(snakeFile)) return;
+  const raw = fs.readFileSync(snakeFile, 'utf8').trim();
+  const isDark = theme === 'dark';
+  const cardBg = isDark ? '#121113' : '#fbf9f7';
+  const border = isDark ? '#322f35' : '#dfd6cc';
+  const prompt = isDark ? '#e78a53' : '#c96a33';
+  const title = isDark ? '#f5f1ec' : '#121113';
+  const mono = "'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace";
+
+  const vbMatch = raw.match(/viewBox="([^"]+)"/);
+  const vb = vbMatch ? vbMatch[1] : '-16 -32 880 192';
+  const nested = raw.replace(
+    /^<svg\b[^>]*>/,
+    `<svg x="16" y="38" width="808" height="176" viewBox="${vb}" xmlns="http://www.w3.org/2000/svg">`
+  );
+
+  const activityIcon = `<svg x="20" y="17.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="${prompt}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/></svg>`;
+
+  const doc = `<svg width="840" height="218" viewBox="0 0 840 218" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="0.5" width="839" height="217" rx="6" ry="6" fill="${cardBg}" stroke="${border}" stroke-width="1" />
+  ${activityIcon}
+  <text x="44" y="30" font-family="${mono}" font-size="13.5" font-weight="700">
+    <tspan fill="${prompt}">$</tspan><tspan fill="${title}"> git log --graph</tspan>
+  </text>
+  ${nested}
+</svg>
+`;
+  fs.writeFileSync(outFile, doc, 'utf8');
 }
 
 async function main() {
@@ -393,7 +427,10 @@ async function main() {
   fs.writeFileSync(path.join(OUT_DIR, 'git-stats-dark.svg'), darkSvg, 'utf8');
   fs.writeFileSync(path.join(OUT_DIR, 'git-stats-light.svg'), lightSvg, 'utf8');
 
-  console.log('Generated git-stats-dark.svg & git-stats-light.svg:', JSON.stringify(data.stats));
+  wrapSnakeCard(path.join(OUT_DIR, 'github-snake-dark.svg'), path.join(OUT_DIR, 'snake-card-dark.svg'), 'dark');
+  wrapSnakeCard(path.join(OUT_DIR, 'github-snake.svg'), path.join(OUT_DIR, 'snake-card-light.svg'), 'light');
+
+  console.log('Generated git-stats & snake-card SVGs:', JSON.stringify(data.stats));
 }
 
 main().catch((err) => {

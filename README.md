@@ -1,60 +1,66 @@
 <div align="center">
 
-<!-- Seamless Header Banner with Decrypted Text Animation -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-banner-light.svg" />
-  <img src="./assets/header-banner-dark.svg" width="100%" alt="Hi, I'm Kiet — Full-Stack Web Developer" />
-</picture>
-
+<!-- Hero Card (Decrypted Text + Bio) -->
 <p>
-  <strong>Full-Stack Web Developer</strong> focused on building clean, responsive, and scalable web applications.<br />
-  Passionate about modern JavaScript ecosystems, intuitive UI/UX, and turning ideas into real-world products.
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-banner-light.svg" />
+    <img src="./assets/header-banner-dark.svg" width="100%" alt="Hi, I'm Kiet — Full-Stack Web Developer" />
+  </picture>
 </p>
 
 <!-- Social Links (Update the placeholder URLs below with your own links) -->
 <p>
   <a href="https://linkedin.com/in/your-linkedin" target="_blank">
-    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/social-linkedin-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/social-linkedin-light.svg" />
+      <img src="./assets/social-linkedin-dark.svg" alt="LinkedIn" />
+    </picture>
+  </a>&nbsp;
   <a href="mailto:your.email@example.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/social-email-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/social-email-light.svg" />
+      <img src="./assets/social-email-dark.svg" alt="Email" />
+    </picture>
+  </a>&nbsp;
   <a href="https://your-portfolio.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/social-portfolio-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/social-portfolio-light.svg" />
+      <img src="./assets/social-portfolio-dark.svg" alt="Portfolio" />
+    </picture>
+  </a>&nbsp;
   <a href="https://facebook.com/your-profile" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/social-facebook-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/social-facebook-light.svg" />
+      <img src="./assets/social-facebook-dark.svg" alt="Facebook" />
+    </picture>
   </a>
 </p>
 
-</div>
-
----
-
-## 👋 About Me
-
-- 🔭 **Currently working on:** Full-stack web applications using React, TypeScript, and Node.js
-- 🌱 **Currently learning:** System design, backend architecture, RESTful APIs, and cloud deployment
-- ⚡ **Interests & Strengths:** Clean UI/UX implementation, problem-solving, and writing maintainable code
-
----
-
-## 🛠️ Tech Stack
-
-<p align="center">
+<!-- About Me Card -->
+<p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/tech-stack-light.svg" />
-    <img src="./assets/tech-stack-dark.svg" width="100%" alt="Tech Stack Table (Languages: TypeScript, JavaScript, HTML5, CSS3, MySQL; Frameworks: React, Node.js, Express, Tailwind CSS, Vite; Tools: Git, GitHub, Docker, Linux, Vercel)" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-card-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/about-card-light.svg" />
+    <img src="./assets/about-card-dark.svg" width="100%" alt="About Me" />
   </picture>
 </p>
 
----
+<!-- Tech Stack Card -->
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech-stack-light.svg" />
+    <img src="./assets/tech-stack-dark.svg" width="100%" alt="Tech Stack" />
+  </picture>
+</p>
 
-## 📊 GitHub Stats
-
-<p align="center">
+<!-- Terminal Git Stats & Languages Cards -->
+<p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PhaiKietKhong/PhaiKietKhong/output/git-stats-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PhaiKietKhong/PhaiKietKhong/output/git-stats-light.svg" />
@@ -62,10 +68,13 @@
   </picture>
 </p>
 
-<p align="center">
+<!-- Contribution Snake Card -->
+<p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PhaiKietKhong/PhaiKietKhong/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PhaiKietKhong/PhaiKietKhong/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/PhaiKietKhong/PhaiKietKhong/output/github-snake-dark.svg" width="100%" alt="GitHub Contribution Snake Animation" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PhaiKietKhong/PhaiKietKhong/output/snake-card-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PhaiKietKhong/PhaiKietKhong/output/snake-card-light.svg" />
+    <img src="https://raw.githubusercontent.com/PhaiKietKhong/PhaiKietKhong/output/snake-card-dark.svg" width="100%" alt="GitHub Contribution Snake Animation" />
   </picture>
 </p>
+
+</div>
