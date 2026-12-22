@@ -3,9 +3,9 @@
 <!-- Hero Card (Decrypted Text + Bio) -->
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-banner-light.svg" />
-    <img src="./assets/header-banner-dark.svg" width="100%" alt="Hi, I'm Kiet — Full-Stack Web Developer" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-banner-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-banner-light.svg?v=2" />
+    <img src="./assets/header-banner-dark.svg?v=2" width="100%" alt="Hi, I'm Kiet — Full-Stack Web Developer" />
   </picture>
 </p>
 
@@ -44,9 +44,9 @@
 <!-- About Me Card -->
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-card-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/about-card-light.svg" />
-    <img src="./assets/about-card-dark.svg" width="100%" alt="About Me" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-card-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/about-card-light.svg?v=2" />
+    <img src="./assets/about-card-dark.svg?v=2" width="100%" alt="About Me" />
   </picture>
 </p>
 
