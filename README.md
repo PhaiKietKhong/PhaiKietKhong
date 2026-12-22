@@ -55,6 +55,14 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PhaiKietKhong&show_icons=true&count_private=true&bg_color=121113&title_color=e78a53&icon_color=5f8787&ring_color=e78a53&text_color=e5e1dc&border_color=322f35&border_radius=6" alt="Kiet's GitHub Stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=PhaiKietKhong&background=121113&border=322f35&stroke=252328&ring=e78a53&fire=e78a53&currStreakNum=f5f1ec&sideNums=f5f1ec&currStreakLabel=e78a53&sideLabels=5f8787&dates=9a958e&border_radius=6" alt="Kiet's GitHub Streak Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PhaiKietKhong&layout=compact&bg_color=121113&title_color=e78a53&text_color=e5e1dc&border_color=322f35&border_radius=6" alt="Kiet's Top Languages" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PhaiKietKhong/PhaiKietKhong/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PhaiKietKhong/PhaiKietKhong/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/PhaiKietKhong/PhaiKietKhong/output/github-snake-dark.svg" width="100%" alt="GitHub Contribution Snake Animation" />
+  </picture>
 </p>
