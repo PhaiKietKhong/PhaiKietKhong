@@ -14,26 +14,29 @@
   </defs>
   <style>
     
-    @keyframes appleCardIn {
-      from { opacity: 0; transform: translateY(5px); }
+    @keyframes cardDropIn {
+      from { opacity: 0; transform: translateY(-9px); }
       to   { opacity: 1; transform: translateY(0); }
     }
-    @keyframes appleItemIn {
-      from { opacity: 0; transform: translateY(3.5px); }
-      to   { opacity: 1; transform: translateY(0); }
+    @keyframes cascadeLoop {
+      0%     { opacity: 0; transform: translate(-8px, -11px); animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1); }
+      5.5%   { opacity: 1; transform: translate(0, 0); }
+      92.5%  { opacity: 1; transform: translate(0, 0); animation-timing-function: ease-in; }
+      97%    { opacity: 0; transform: translate(0, 4px); }
+      100%   { opacity: 0; transform: translate(-8px, -11px); }
     }
-    .hero-shell { animation: appleCardIn 0.52s cubic-bezier(0.16, 1, 0.3, 1) 0s both; }
-    .hero-pill  { animation: appleItemIn 0.48s cubic-bezier(0.16, 1, 0.3, 1) 0.14s both; }
-    .hero-bio-1 { animation: appleItemIn 0.48s cubic-bezier(0.16, 1, 0.3, 1) 0.22s both; }
-    .hero-bio-2 { animation: appleItemIn 0.48s cubic-bezier(0.16, 1, 0.3, 1) 0.30s both; }
+    .hero-shell { animation: cardDropIn 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0s both; }
+    .hero-pill  { animation: cascadeLoop 18s linear 0.35s infinite both; }
+    .hero-bio-1 { animation: cascadeLoop 18s linear 0.60s infinite both; }
+    .hero-bio-2 { animation: cascadeLoop 18s linear 0.85s infinite both; }
     .title-char { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 38px; font-weight: 700; text-anchor: middle; }
     .cipher { fill: #e78a53; opacity: 0; }
-    .f0 { animation: tick0 0.36s steps(1, end) infinite; }
-    .f1 { animation: tick1 0.36s steps(1, end) infinite; }
-    .f2 { animation: tick2 0.36s steps(1, end) infinite; }
-    .f3 { animation: tick3 0.36s steps(1, end) infinite; }
-    .f4 { animation: tick4 0.36s steps(1, end) infinite; }
-    .f5 { animation: tick5 0.36s steps(1, end) infinite; }
+    .f0 { animation: tick0 0.42s steps(1, end) infinite; }
+    .f1 { animation: tick1 0.42s steps(1, end) infinite; }
+    .f2 { animation: tick2 0.42s steps(1, end) infinite; }
+    .f3 { animation: tick3 0.42s steps(1, end) infinite; }
+    .f4 { animation: tick4 0.42s steps(1, end) infinite; }
+    .f5 { animation: tick5 0.42s steps(1, end) infinite; }
     @keyframes tick0 { 0% { opacity: 0.95; } 16.67%, 100% { opacity: 0; } }
     @keyframes tick1 { 0% { opacity: 0; } 16.67% { opacity: 0.95; } 33.33%, 100% { opacity: 0; } }
     @keyframes tick2 { 0% { opacity: 0; } 33.33% { opacity: 0.95; } 50.00%, 100% { opacity: 0; } }
@@ -50,48 +53,48 @@
     .d7 { animation-delay: -0.29s; }
     .d8 { animation-delay: -0.13s; }
     .d9 { animation-delay: -0.23s; }
-    .cursor { fill: #e78a53; animation: blink 1.1s steps(1, end) infinite; }
+    .cursor { fill: #e78a53; animation: blink 1.15s steps(1, end) infinite; }
     @keyframes blink { 0%, 50% { opacity: 0.95; } 50.01%, 100% { opacity: 0; } }
-    .sc-wrap-0 { animation: hideSc0 7.5s linear infinite; }
-    @keyframes hideSc0 { 0%, 4.99% { opacity: 1; } 5%, 91.99% { opacity: 0; } 92%, 100% { opacity: 1; } }
-    .rev-0 { animation: showRev0 7.5s linear infinite; }
-    @keyframes showRev0 { 0%, 4.99% { opacity: 0; fill: #e78a53; } 5% { opacity: 1; fill: #f3a87a; } 7.2%, 91.99% { opacity: 1; fill: #f5f1ec; } 92%, 100% { opacity: 0; } }
-    .sc-wrap-1 { animation: hideSc1 7.5s linear infinite; }
-    @keyframes hideSc1 { 0%, 7.99% { opacity: 1; } 8%, 92.39% { opacity: 0; } 92.4%, 100% { opacity: 1; } }
-    .rev-1 { animation: showRev1 7.5s linear infinite; }
-    @keyframes showRev1 { 0%, 7.99% { opacity: 0; fill: #e78a53; } 8% { opacity: 1; fill: #f3a87a; } 10.2%, 92.39% { opacity: 1; fill: #f5f1ec; } 92.4%, 100% { opacity: 0; } }
-    .sc-wrap-2 { animation: hideSc2 7.5s linear infinite; }
-    @keyframes hideSc2 { 0%, 10.99% { opacity: 1; } 11%, 92.79% { opacity: 0; } 92.8%, 100% { opacity: 1; } }
-    .rev-2 { animation: showRev2 7.5s linear infinite; }
-    @keyframes showRev2 { 0%, 10.99% { opacity: 0; fill: #e78a53; } 11% { opacity: 1; fill: #f3a87a; } 13.2%, 92.79% { opacity: 1; fill: #f5f1ec; } 92.8%, 100% { opacity: 0; } }
-    .sc-wrap-3 { animation: hideSc3 7.5s linear infinite; }
-    @keyframes hideSc3 { 0%, 13.99% { opacity: 1; } 14%, 93.19% { opacity: 0; } 93.2%, 100% { opacity: 1; } }
-    .rev-3 { animation: showRev3 7.5s linear infinite; }
-    @keyframes showRev3 { 0%, 13.99% { opacity: 0; fill: #e78a53; } 14% { opacity: 1; fill: #f3a87a; } 16.2%, 93.19% { opacity: 1; fill: #f5f1ec; } 93.2%, 100% { opacity: 0; } }
-    .sc-wrap-4 { animation: hideSc4 7.5s linear infinite; }
-    @keyframes hideSc4 { 0%, 16.99% { opacity: 1; } 17%, 93.59% { opacity: 0; } 93.6%, 100% { opacity: 1; } }
-    .rev-4 { animation: showRev4 7.5s linear infinite; }
-    @keyframes showRev4 { 0%, 16.99% { opacity: 0; fill: #e78a53; } 17% { opacity: 1; fill: #f3a87a; } 19.2%, 93.59% { opacity: 1; fill: #f5f1ec; } 93.6%, 100% { opacity: 0; } }
-    .sc-wrap-5 { animation: hideSc5 7.5s linear infinite; }
-    @keyframes hideSc5 { 0%, 19.99% { opacity: 1; } 20%, 93.99% { opacity: 0; } 94%, 100% { opacity: 1; } }
-    .rev-5 { animation: showRev5 7.5s linear infinite; }
-    @keyframes showRev5 { 0%, 19.99% { opacity: 0; fill: #e78a53; } 20% { opacity: 1; fill: #f3a87a; } 22.2%, 93.99% { opacity: 1; fill: #f5f1ec; } 94%, 100% { opacity: 0; } }
-    .sc-wrap-6 { animation: hideSc6 7.5s linear infinite; }
-    @keyframes hideSc6 { 0%, 22.99% { opacity: 1; } 23%, 94.39% { opacity: 0; } 94.4%, 100% { opacity: 1; } }
-    .rev-6 { animation: showRev6 7.5s linear infinite; }
-    @keyframes showRev6 { 0%, 22.99% { opacity: 0; fill: #e78a53; } 23% { opacity: 1; fill: #f3a87a; } 25.2%, 94.39% { opacity: 1; fill: #f5f1ec; } 94.4%, 100% { opacity: 0; } }
-    .sc-wrap-7 { animation: hideSc7 7.5s linear infinite; }
-    @keyframes hideSc7 { 0%, 25.99% { opacity: 1; } 26%, 94.79% { opacity: 0; } 94.8%, 100% { opacity: 1; } }
-    .rev-7 { animation: showRev7 7.5s linear infinite; }
-    @keyframes showRev7 { 0%, 25.99% { opacity: 0; fill: #e78a53; } 26% { opacity: 1; fill: #f3a87a; } 28.2%, 94.79% { opacity: 1; fill: #f5f1ec; } 94.8%, 100% { opacity: 0; } }
-    .sc-wrap-8 { animation: hideSc8 7.5s linear infinite; }
-    @keyframes hideSc8 { 0%, 28.99% { opacity: 1; } 29%, 95.19% { opacity: 0; } 95.2%, 100% { opacity: 1; } }
-    .rev-8 { animation: showRev8 7.5s linear infinite; }
-    @keyframes showRev8 { 0%, 28.99% { opacity: 0; fill: #e78a53; } 29% { opacity: 1; fill: #f3a87a; } 31.2%, 95.19% { opacity: 1; fill: #f5f1ec; } 95.2%, 100% { opacity: 0; } }
-    .sc-wrap-9 { animation: hideSc9 7.5s linear infinite; }
-    @keyframes hideSc9 { 0%, 31.99% { opacity: 1; } 32%, 95.59% { opacity: 0; } 95.6%, 100% { opacity: 1; } }
-    .rev-9 { animation: showRev9 7.5s linear infinite; }
-    @keyframes showRev9 { 0%, 31.99% { opacity: 0; fill: #e78a53; } 32% { opacity: 1; fill: #f3a87a; } 34.2%, 95.59% { opacity: 1; fill: #f5f1ec; } 95.6%, 100% { opacity: 0; } }
+    .sc-wrap-0 { animation: hideSc0 9s linear infinite; }
+    @keyframes hideSc0 { 0%, 4.49% { opacity: 1; } 4.5%, 92.99% { opacity: 0; } 93%, 100% { opacity: 1; } }
+    .rev-0 { animation: showRev0 9s linear infinite; }
+    @keyframes showRev0 { 0%, 4.49% { opacity: 0; fill: #e78a53; } 4.5% { opacity: 1; fill: #f3a87a; } 6.7%, 92.99% { opacity: 1; fill: #f5f1ec; } 93%, 100% { opacity: 0; } }
+    .sc-wrap-1 { animation: hideSc1 9s linear infinite; }
+    @keyframes hideSc1 { 0%, 7.29% { opacity: 1; } 7.3%, 93.34% { opacity: 0; } 93.35%, 100% { opacity: 1; } }
+    .rev-1 { animation: showRev1 9s linear infinite; }
+    @keyframes showRev1 { 0%, 7.29% { opacity: 0; fill: #e78a53; } 7.3% { opacity: 1; fill: #f3a87a; } 9.5%, 93.34% { opacity: 1; fill: #f5f1ec; } 93.35%, 100% { opacity: 0; } }
+    .sc-wrap-2 { animation: hideSc2 9s linear infinite; }
+    @keyframes hideSc2 { 0%, 10.09% { opacity: 1; } 10.1%, 93.69% { opacity: 0; } 93.7%, 100% { opacity: 1; } }
+    .rev-2 { animation: showRev2 9s linear infinite; }
+    @keyframes showRev2 { 0%, 10.09% { opacity: 0; fill: #e78a53; } 10.1% { opacity: 1; fill: #f3a87a; } 12.3%, 93.69% { opacity: 1; fill: #f5f1ec; } 93.7%, 100% { opacity: 0; } }
+    .sc-wrap-3 { animation: hideSc3 9s linear infinite; }
+    @keyframes hideSc3 { 0%, 12.89% { opacity: 1; } 12.9%, 94.04% { opacity: 0; } 94.05%, 100% { opacity: 1; } }
+    .rev-3 { animation: showRev3 9s linear infinite; }
+    @keyframes showRev3 { 0%, 12.89% { opacity: 0; fill: #e78a53; } 12.9% { opacity: 1; fill: #f3a87a; } 15.1%, 94.04% { opacity: 1; fill: #f5f1ec; } 94.05%, 100% { opacity: 0; } }
+    .sc-wrap-4 { animation: hideSc4 9s linear infinite; }
+    @keyframes hideSc4 { 0%, 15.69% { opacity: 1; } 15.7%, 94.39% { opacity: 0; } 94.4%, 100% { opacity: 1; } }
+    .rev-4 { animation: showRev4 9s linear infinite; }
+    @keyframes showRev4 { 0%, 15.69% { opacity: 0; fill: #e78a53; } 15.7% { opacity: 1; fill: #f3a87a; } 17.9%, 94.39% { opacity: 1; fill: #f5f1ec; } 94.4%, 100% { opacity: 0; } }
+    .sc-wrap-5 { animation: hideSc5 9s linear infinite; }
+    @keyframes hideSc5 { 0%, 18.49% { opacity: 1; } 18.5%, 94.74% { opacity: 0; } 94.75%, 100% { opacity: 1; } }
+    .rev-5 { animation: showRev5 9s linear infinite; }
+    @keyframes showRev5 { 0%, 18.49% { opacity: 0; fill: #e78a53; } 18.5% { opacity: 1; fill: #f3a87a; } 20.7%, 94.74% { opacity: 1; fill: #f5f1ec; } 94.75%, 100% { opacity: 0; } }
+    .sc-wrap-6 { animation: hideSc6 9s linear infinite; }
+    @keyframes hideSc6 { 0%, 21.29% { opacity: 1; } 21.3%, 95.09% { opacity: 0; } 95.1%, 100% { opacity: 1; } }
+    .rev-6 { animation: showRev6 9s linear infinite; }
+    @keyframes showRev6 { 0%, 21.29% { opacity: 0; fill: #e78a53; } 21.3% { opacity: 1; fill: #f3a87a; } 23.5%, 95.09% { opacity: 1; fill: #f5f1ec; } 95.1%, 100% { opacity: 0; } }
+    .sc-wrap-7 { animation: hideSc7 9s linear infinite; }
+    @keyframes hideSc7 { 0%, 24.09% { opacity: 1; } 24.1%, 95.44% { opacity: 0; } 95.45%, 100% { opacity: 1; } }
+    .rev-7 { animation: showRev7 9s linear infinite; }
+    @keyframes showRev7 { 0%, 24.09% { opacity: 0; fill: #e78a53; } 24.1% { opacity: 1; fill: #f3a87a; } 26.3%, 95.44% { opacity: 1; fill: #f5f1ec; } 95.45%, 100% { opacity: 0; } }
+    .sc-wrap-8 { animation: hideSc8 9s linear infinite; }
+    @keyframes hideSc8 { 0%, 26.89% { opacity: 1; } 26.9%, 95.79% { opacity: 0; } 95.8%, 100% { opacity: 1; } }
+    .rev-8 { animation: showRev8 9s linear infinite; }
+    @keyframes showRev8 { 0%, 26.89% { opacity: 0; fill: #e78a53; } 26.9% { opacity: 1; fill: #f3a87a; } 29.1%, 95.79% { opacity: 1; fill: #f5f1ec; } 95.8%, 100% { opacity: 0; } }
+    .sc-wrap-9 { animation: hideSc9 9s linear infinite; }
+    @keyframes hideSc9 { 0%, 29.69% { opacity: 1; } 29.7%, 96.14% { opacity: 0; } 96.15%, 100% { opacity: 1; } }
+    .rev-9 { animation: showRev9 9s linear infinite; }
+    @keyframes showRev9 { 0%, 29.69% { opacity: 0; fill: #e78a53; } 29.7% { opacity: 1; fill: #f3a87a; } 31.9%, 96.14% { opacity: 1; fill: #f5f1ec; } 96.15%, 100% { opacity: 0; } }
     @media (prefers-reduced-motion: reduce) {
       .hero-shell, .hero-pill, .hero-bio-1, .hero-bio-2 { animation: none !important; opacity: 1 !important; transform: none !important; }
       [class^="sc-wrap-"] { animation: none !important; opacity: 0 !important; }

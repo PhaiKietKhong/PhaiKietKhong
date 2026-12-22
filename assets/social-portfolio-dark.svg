@@ -1,22 +1,28 @@
 <svg width="124" height="34" viewBox="0 0 124 34" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
     
-    @keyframes appleCardIn {
-      from { opacity: 0; transform: translateY(5px); }
+    @keyframes cardDropIn {
+      from { opacity: 0; transform: translateY(-9px); }
       to   { opacity: 1; transform: translateY(0); }
     }
-    @keyframes appleItemIn {
-      from { opacity: 0; transform: translateY(3.5px); }
-      to   { opacity: 1; transform: translateY(0); }
+    @keyframes cascadeLoop {
+      0%     { opacity: 0; transform: translate(-8px, -11px); animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1); }
+      5.5%   { opacity: 1; transform: translate(0, 0); }
+      92.5%  { opacity: 1; transform: translate(0, 0); animation-timing-function: ease-in; }
+      97%    { opacity: 0; transform: translate(0, 4px); }
+      100%   { opacity: 0; transform: translate(-8px, -11px); }
     }
-    .btn-shell { animation: appleItemIn 0.45s cubic-bezier(0.16, 1, 0.3, 1) 0.22s both; }
+    .btn-shell { animation: cardDropIn 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.76s both; }
+    .btn-inner { animation: cascadeLoop 18s linear 0.76s infinite both; }
     @media (prefers-reduced-motion: reduce) {
-      .btn-shell { animation: none !important; opacity: 1 !important; transform: none !important; }
+      .btn-shell, .btn-inner { animation: none !important; opacity: 1 !important; transform: none !important; }
     }
   </style>
   <g class="btn-shell">
     <rect x="0.5" y="0.5" width="123" height="33" rx="6" ry="6" fill="#121113" stroke="#322f35" stroke-width="1" />
-    <svg x="14" y="9.5" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#8db3b3" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
-    <text x="36" y="21.5" fill="#f5f1ec" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">Portfolio</text>
+    <g class="btn-inner">
+      <svg x="14" y="9.5" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#8db3b3" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+      <text x="36" y="21.5" fill="#f5f1ec" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">Portfolio</text>
+    </g>
   </g>
 </svg>
