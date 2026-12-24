@@ -18,7 +18,7 @@
       <img src="./assets/social-email-dark.svg" alt="Email" />
     </picture>
   </a>&nbsp;
-  <a href="https://your-portfolio.com" target="_blank">
+  <a href="https://kiet-portfolio-liard.vercel.app/" target="_blank">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/social-portfolio-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/social-portfolio-light.svg" />
