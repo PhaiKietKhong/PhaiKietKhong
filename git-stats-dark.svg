@@ -1,0 +1,254 @@
+<svg width="840" height="232" viewBox="0 0 840 232" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="stats_left_clip_dark">
+      <rect x="0.5" y="0.5" width="411" height="231" rx="6" ry="6" />
+    </clipPath>
+    <clipPath id="langs_right_clip_dark">
+      <rect x="428.5" y="0.5" width="411" height="231" rx="6" ry="6" />
+    </clipPath>
+  </defs>
+  <style>
+    @keyframes waveDrop {
+      0%     { opacity: 0; transform: translateY(-24px); animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); }
+      3.4%   { opacity: 1; transform: translateY(2px);   animation-timing-function: ease-out; }
+      4.6%   { opacity: 1; transform: translateY(0); }
+      92%    { opacity: 1; transform: translateY(0);     animation-timing-function: ease-in; }
+      96%    { opacity: 0; transform: translateY(12px); }
+      100%   { opacity: 0; transform: translateY(-24px); }
+    }
+    .stats-hdr   { animation: waveDrop 10s linear 0.26s infinite both; }
+    .bar-0       { animation: waveDrop 10s linear 0.36s infinite both; }
+    .bar-1       { animation: waveDrop 10s linear 0.45s infinite both; }
+    .bar-2       { animation: waveDrop 10s linear 0.54s infinite both; }
+    .bar-3       { animation: waveDrop 10s linear 0.63s infinite both; }
+    .bar-4       { animation: waveDrop 10s linear 0.72s infinite both; }
+    .langs-hdr   { animation: waveDrop 10s linear 0.32s infinite both; }
+    .wf-0 { animation: waveDrop 10s linear 0.42s infinite both; }
+    .wf-1 { animation: waveDrop 10s linear 0.47s infinite both; }
+    .wf-2 { animation: waveDrop 10s linear 0.53s infinite both; }
+    .wf-3 { animation: waveDrop 10s linear 0.58s infinite both; }
+    .wf-4 { animation: waveDrop 10s linear 0.64s infinite both; }
+    .wf-5 { animation: waveDrop 10s linear 0.70s infinite both; }
+    .wf-6 { animation: waveDrop 10s linear 0.75s infinite both; }
+    .wf-7 { animation: waveDrop 10s linear 0.80s infinite both; }
+    .wf-8 { animation: waveDrop 10s linear 0.86s infinite both; }
+    .wf-9 { animation: waveDrop 10s linear 0.92s infinite both; }
+    .lg-0 { animation: waveDrop 10s linear 0.50s infinite both; }
+    .lg-1 { animation: waveDrop 10s linear 0.59s infinite both; }
+    .lg-2 { animation: waveDrop 10s linear 0.68s infinite both; }
+    .lg-3 { animation: waveDrop 10s linear 0.77s infinite both; }
+    .lg-sum      { animation: waveDrop 10s linear 0.86s infinite both; }
+    @media (prefers-reduced-motion: reduce) {
+      .stats-hdr, .bar-0, .bar-1, .bar-2, .bar-3, .bar-4, .langs-hdr, .lg-sum, .wf-0, .wf-1, .wf-2, .wf-3, .wf-4, .wf-5, .wf-6, .wf-7, .wf-8, .wf-9, .lg-0, .lg-1, .lg-2, .lg-3 { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+
+  <!-- Left Card: git stats -->
+  <g clip-path="url(#stats_left_clip_dark)">
+    <rect x="0" y="0" width="412" height="232" fill="#121113" />
+    <g class="stats-hdr">
+      <svg x="20" y="17.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#e78a53" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><line x1="18" x2="18" y1="20" y2="10"/><line x1="12" x2="12" y1="20" y2="4"/><line x1="6" x2="6" y1="20" y2="14"/></svg>
+      <text x="44" y="30" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">
+        <tspan fill="#e78a53">$</tspan><tspan fill="#f5f1ec"> git stats</tspan>
+      </text>
+    </g>
+    
+    <!-- Bar: contribs -->
+    <g class="bar-0">
+      <rect x="39.0" y="186.0" width="8" height="8" rx="1.5" fill="#693519" />
+      <rect x="49.0" y="186.0" width="8" height="8" rx="1.5" fill="#693519" />
+      <rect x="59.0" y="186.0" width="8" height="8" rx="1.5" fill="#693519" />
+      <rect x="69.0" y="186.0" width="8" height="8" rx="1.5" fill="#693519" />
+      <rect x="39.0" y="176.0" width="8" height="8" rx="1.5" fill="#7a3e1f" />
+      <rect x="49.0" y="176.0" width="8" height="8" rx="1.5" fill="#7a3e1f" />
+      <rect x="59.0" y="176.0" width="8" height="8" rx="1.5" fill="#7a3e1f" />
+      <rect x="69.0" y="176.0" width="8" height="8" rx="1.5" fill="#7a3e1f" />
+      <rect x="39.0" y="166.0" width="8" height="8" rx="1.5" fill="#8c4925" />
+      <rect x="49.0" y="166.0" width="8" height="8" rx="1.5" fill="#8c4925" />
+      <rect x="59.0" y="166.0" width="8" height="8" rx="1.5" fill="#8c4925" />
+      <rect x="69.0" y="166.0" width="8" height="8" rx="1.5" fill="#8c4925" />
+      <rect x="39.0" y="156.0" width="8" height="8" rx="1.5" fill="#9e532b" />
+      <rect x="49.0" y="156.0" width="8" height="8" rx="1.5" fill="#9e532b" />
+      <rect x="59.0" y="156.0" width="8" height="8" rx="1.5" fill="#9e532b" />
+      <rect x="69.0" y="156.0" width="8" height="8" rx="1.5" fill="#9e532b" />
+      <rect x="39.0" y="146.0" width="8" height="8" rx="1.5" fill="#b05e30" />
+      <rect x="49.0" y="146.0" width="8" height="8" rx="1.5" fill="#b05e30" />
+      <rect x="59.0" y="146.0" width="8" height="8" rx="1.5" fill="#b05e30" />
+      <rect x="69.0" y="146.0" width="8" height="8" rx="1.5" fill="#b05e30" />
+      <rect x="39.0" y="136.0" width="8" height="8" rx="1.5" fill="#c26a37" />
+      <rect x="49.0" y="136.0" width="8" height="8" rx="1.5" fill="#c26a37" />
+      <rect x="59.0" y="136.0" width="8" height="8" rx="1.5" fill="#c26a37" />
+      <rect x="69.0" y="136.0" width="8" height="8" rx="1.5" fill="#c26a37" />
+      <rect x="39.0" y="126.0" width="8" height="8" rx="1.5" fill="#d1753f" />
+      <rect x="49.0" y="126.0" width="8" height="8" rx="1.5" fill="#d1753f" />
+      <rect x="59.0" y="126.0" width="8" height="8" rx="1.5" fill="#d1753f" />
+      <rect x="69.0" y="126.0" width="8" height="8" rx="1.5" fill="#d1753f" />
+      <rect x="39.0" y="116.0" width="8" height="8" rx="1.5" fill="#de8049" />
+      <rect x="49.0" y="116.0" width="8" height="8" rx="1.5" fill="#de8049" />
+      <rect x="59.0" y="116.0" width="8" height="8" rx="1.5" fill="#de8049" />
+      <rect x="69.0" y="116.0" width="8" height="8" rx="1.5" fill="#de8049" />
+      <rect x="39.0" y="106.0" width="8" height="8" rx="1.5" fill="#e78a53" />
+      <rect x="49.0" y="106.0" width="8" height="8" rx="1.5" fill="#e78a53" />
+      <rect x="59.0" y="106.0" width="8" height="8" rx="1.5" fill="#e78a53" />
+      <rect x="69.0" y="106.0" width="8" height="8" rx="1.5" fill="#e78a53" />
+      <rect x="39.0" y="96.0" width="8" height="8" rx="1.5" fill="#ed9763" />
+      <rect x="49.0" y="96.0" width="8" height="8" rx="1.5" fill="#ed9763" />
+      <rect x="59.0" y="96.0" width="8" height="8" rx="1.5" fill="#ed9763" />
+      <rect x="69.0" y="96.0" width="8" height="8" rx="1.5" fill="#ed9763" />
+      <rect x="39.0" y="86.0" width="8" height="8" rx="1.5" fill="#f3a677" />
+      <rect x="49.0" y="86.0" width="8" height="8" rx="1.5" fill="#f3a677" />
+      <rect x="59.0" y="86.0" width="8" height="8" rx="1.5" fill="#f3a677" />
+      <rect x="69.0" y="86.0" width="8" height="8" rx="1.5" fill="#f3a677" />
+      <rect x="39.0" y="76.0" width="8" height="8" rx="1.5" fill="#f8b990" />
+      <rect x="49.0" y="76.0" width="8" height="8" rx="1.5" fill="#f8b990" />
+      <rect x="59.0" y="76.0" width="8" height="8" rx="1.5" fill="#f8b990" />
+      <rect x="69.0" y="76.0" width="8" height="8" rx="1.5" fill="#f8b990" />
+      <text x="58" y="67.0" fill="#f5f1ec" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" text-anchor="middle">891</text>
+      <text x="58" y="213" fill="#9a958e" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" text-anchor="middle">contribs</text>
+    </g>
+
+    <!-- Bar: commits -->
+    <g class="bar-1">
+      <rect x="113.0" y="186.0" width="8" height="8" rx="1.5" fill="#693519" />
+      <rect x="123.0" y="186.0" width="8" height="8" rx="1.5" fill="#693519" />
+      <rect x="133.0" y="186.0" width="8" height="8" rx="1.5" fill="#693519" />
+      <rect x="143.0" y="186.0" width="8" height="8" rx="1.5" fill="#693519" />
+      <rect x="113.0" y="176.0" width="8" height="8" rx="1.5" fill="#7a3e1f" />
+      <rect x="123.0" y="176.0" width="8" height="8" rx="1.5" fill="#7a3e1f" />
+      <rect x="133.0" y="176.0" width="8" height="8" rx="1.5" fill="#7a3e1f" />
+      <rect x="143.0" y="176.0" width="8" height="8" rx="1.5" fill="#7a3e1f" />
+      <rect x="113.0" y="166.0" width="8" height="8" rx="1.5" fill="#8c4925" />
+      <rect x="123.0" y="166.0" width="8" height="8" rx="1.5" fill="#8c4925" />
+      <rect x="133.0" y="166.0" width="8" height="8" rx="1.5" fill="#8c4925" />
+      <rect x="143.0" y="166.0" width="8" height="8" rx="1.5" fill="#8c4925" />
+      <rect x="113.0" y="156.0" width="8" height="8" rx="1.5" fill="#9e532b" />
+      <rect x="123.0" y="156.0" width="8" height="8" rx="1.5" fill="#9e532b" />
+      <rect x="133.0" y="156.0" width="8" height="8" rx="1.5" fill="#9e532b" />
+      <rect x="143.0" y="156.0" width="8" height="8" rx="1.5" fill="#9e532b" />
+      <rect x="113.0" y="146.0" width="8" height="8" rx="1.5" fill="#b05e30" />
+      <rect x="123.0" y="146.0" width="8" height="8" rx="1.5" fill="#b05e30" />
+      <rect x="133.0" y="146.0" width="8" height="8" rx="1.5" fill="#b05e30" />
+      <rect x="143.0" y="146.0" width="8" height="8" rx="1.5" fill="#b05e30" />
+      <rect x="113.0" y="136.0" width="8" height="8" rx="1.5" fill="#c26a37" />
+      <rect x="123.0" y="136.0" width="8" height="8" rx="1.5" fill="#c26a37" />
+      <rect x="133.0" y="136.0" width="8" height="8" rx="1.5" fill="#c26a37" />
+      <rect x="143.0" y="136.0" width="8" height="8" rx="1.5" fill="#c26a37" />
+      <rect x="113.0" y="126.0" width="8" height="8" rx="1.5" fill="#d1753f" />
+      <rect x="123.0" y="126.0" width="8" height="8" rx="1.5" fill="#d1753f" />
+      <rect x="133.0" y="126.0" width="8" height="8" rx="1.5" fill="#d1753f" />
+      <rect x="143.0" y="126.0" width="8" height="8" rx="1.5" fill="#d1753f" />
+      <rect x="113.0" y="116.0" width="8" height="8" rx="1.5" fill="#de8049" />
+      <rect x="123.0" y="116.0" width="8" height="8" rx="1.5" fill="#de8049" />
+      <rect x="133.0" y="116.0" width="8" height="8" rx="1.5" fill="#de8049" />
+      <rect x="143.0" y="116.0" width="8" height="8" rx="1.5" fill="#de8049" />
+      <rect x="113.0" y="106.0" width="8" height="8" rx="1.5" fill="#e78a53" />
+      <rect x="123.0" y="106.0" width="8" height="8" rx="1.5" fill="#e78a53" />
+      <rect x="133.0" y="106.0" width="8" height="8" rx="1.5" fill="#e78a53" />
+      <rect x="143.0" y="106.0" width="8" height="8" rx="1.5" fill="#e78a53" />
+      <rect x="113.0" y="96.0" width="8" height="8" rx="1.5" fill="#ed9763" />
+      <rect x="123.0" y="96.0" width="8" height="8" rx="1.5" fill="#ed9763" />
+      <rect x="133.0" y="96.0" width="8" height="8" rx="1.5" fill="#ed9763" />
+      <rect x="143.0" y="96.0" width="8" height="8" rx="1.5" fill="#ed9763" />
+      <rect x="113.0" y="86.0" width="8" height="8" rx="1.5" fill="#f3a677" />
+      <rect x="123.0" y="86.0" width="8" height="8" rx="1.5" fill="#f3a677" />
+      <rect x="133.0" y="86.0" width="8" height="8" rx="1.5" fill="#f3a677" />
+      <rect x="143.0" y="86.0" width="8" height="8" rx="1.5" fill="#f3a677" />
+      <text x="132" y="77.0" fill="#f5f1ec" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" text-anchor="middle">758</text>
+      <text x="132" y="213" fill="#9a958e" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" text-anchor="middle">commits</text>
+    </g>
+
+    <!-- Bar: PRs -->
+    <g class="bar-2">
+      <rect x="187.0" y="186.0" width="8" height="8" rx="1.5" fill="#693519" />
+      <rect x="197.0" y="186.0" width="8" height="8" rx="1.5" fill="#693519" />
+      <rect x="207.0" y="186.0" width="8" height="8" rx="1.5" fill="#693519" />
+      <rect x="217.0" y="186.0" width="8" height="8" rx="1.5" fill="#693519" />
+      <rect x="187.0" y="176.0" width="8" height="8" rx="1.5" fill="#7a3e1f" />
+      <rect x="197.0" y="176.0" width="8" height="8" rx="1.5" fill="#7a3e1f" />
+      <rect x="207.0" y="176.0" width="8" height="8" rx="1.5" fill="#7a3e1f" />
+      <rect x="217.0" y="176.0" width="8" height="8" rx="1.5" fill="#7a3e1f" />
+      <rect x="187.0" y="166.0" width="8" height="8" rx="1.5" fill="#8c4925" />
+      <rect x="197.0" y="166.0" width="8" height="8" rx="1.5" fill="#8c4925" />
+      <rect x="207.0" y="166.0" width="8" height="8" rx="1.5" fill="#8c4925" />
+      <rect x="217.0" y="166.0" width="8" height="8" rx="1.5" fill="#8c4925" />
+      <text x="206" y="157.0" fill="#f5f1ec" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" text-anchor="middle">40</text>
+      <text x="206" y="213" fill="#9a958e" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" text-anchor="middle">PRs</text>
+    </g>
+
+    <!-- Bar: repos -->
+    <g class="bar-3">
+      <rect x="261.0" y="186.0" width="8" height="8" rx="1.5" fill="#693519" />
+      <rect x="271.0" y="186.0" width="8" height="8" rx="1.5" fill="#693519" />
+      <rect x="281.0" y="186.0" width="8" height="8" rx="1.5" fill="#693519" />
+      <rect x="291.0" y="186.0" width="8" height="8" rx="1.5" fill="#693519" />
+      <rect x="261.0" y="176.0" width="8" height="8" rx="1.5" fill="#7a3e1f" />
+      <rect x="271.0" y="176.0" width="8" height="8" rx="1.5" fill="#7a3e1f" />
+      <rect x="281.0" y="176.0" width="8" height="8" rx="1.5" fill="#7a3e1f" />
+      <rect x="291.0" y="176.0" width="8" height="8" rx="1.5" fill="#7a3e1f" />
+      <text x="280" y="167.0" fill="#f5f1ec" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" text-anchor="middle">10</text>
+      <text x="280" y="213" fill="#9a958e" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" text-anchor="middle">repos</text>
+    </g>
+
+    <!-- Bar: streak -->
+    <g class="bar-4">
+      <rect x="335.0" y="186.0" width="8" height="8" rx="1.5" fill="#693519" />
+      <rect x="345.0" y="186.0" width="8" height="8" rx="1.5" fill="#693519" />
+      <rect x="355.0" y="186.0" width="8" height="8" rx="1.5" fill="#693519" />
+      <rect x="365.0" y="186.0" width="8" height="8" rx="1.5" fill="#693519" />
+      <rect x="335.0" y="176.0" width="8" height="8" rx="1.5" fill="#7a3e1f" />
+      <rect x="345.0" y="176.0" width="8" height="8" rx="1.5" fill="#7a3e1f" />
+      <rect x="355.0" y="176.0" width="8" height="8" rx="1.5" fill="#7a3e1f" />
+      <rect x="365.0" y="176.0" width="8" height="8" rx="1.5" fill="#7a3e1f" />
+      <text x="354" y="167.0" fill="#f5f1ec" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" text-anchor="middle">9</text>
+      <text x="354" y="213" fill="#9a958e" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" text-anchor="middle">streak</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="411" height="231" rx="6" ry="6" fill="none" stroke="#322f35" stroke-width="1" />
+
+  <!-- Right Card: cloc languages -->
+  <g clip-path="url(#langs_right_clip_dark)">
+    <rect x="428" y="0" width="412" height="232" fill="#121113" />
+    <g class="langs-hdr">
+      <svg x="448" y="17.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#e78a53" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>
+      <text x="472" y="30" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">
+        <tspan fill="#e78a53">$</tspan><tspan fill="#f5f1ec"> cloc --languages</tspan>
+      </text>
+    </g>
+    <g class="wf-0"><rect x="450.0" y="52.0" width="13" height="13" rx="2" fill="#f3a677" /><rect x="465.5" y="52.0" width="13" height="13" rx="2" fill="#f3a677" /><rect x="450.0" y="67.5" width="13" height="13" rx="2" fill="#f3a677" /></g>
+      <g class="wf-1"><rect x="481.0" y="52.0" width="13" height="13" rx="2" fill="#f3a677" /><rect x="496.5" y="52.0" width="13" height="13" rx="2" fill="#f3a677" /><rect x="465.5" y="67.5" width="13" height="13" rx="2" fill="#f3a677" /><rect x="481.0" y="67.5" width="13" height="13" rx="2" fill="#f3a677" /><rect x="450.0" y="83.0" width="13" height="13" rx="2" fill="#ed9662" /><rect x="465.5" y="83.0" width="13" height="13" rx="2" fill="#ed9662" /><rect x="450.0" y="98.5" width="13" height="13" rx="2" fill="#ed9662" /></g>
+      <g class="wf-2"><rect x="512.0" y="52.0" width="13" height="13" rx="2" fill="#f3a677" /><rect x="527.5" y="52.0" width="13" height="13" rx="2" fill="#f3a677" /><rect x="496.5" y="67.5" width="13" height="13" rx="2" fill="#f3a677" /><rect x="512.0" y="67.5" width="13" height="13" rx="2" fill="#f3a677" /><rect x="481.0" y="83.0" width="13" height="13" rx="2" fill="#ed9662" /><rect x="496.5" y="83.0" width="13" height="13" rx="2" fill="#ed9662" /><rect x="465.5" y="98.5" width="13" height="13" rx="2" fill="#ed9662" /><rect x="481.0" y="98.5" width="13" height="13" rx="2" fill="#ed9662" /><rect x="450.0" y="114.0" width="13" height="13" rx="2" fill="#e78a53" /><rect x="465.5" y="114.0" width="13" height="13" rx="2" fill="#e78a53" /><rect x="450.0" y="129.5" width="13" height="13" rx="2" fill="#e78a53" /></g>
+      <g class="wf-3"><rect x="543.0" y="52.0" width="13" height="13" rx="2" fill="#f3a677" /><rect x="558.5" y="52.0" width="13" height="13" rx="2" fill="#f3a677" /><rect x="527.5" y="67.5" width="13" height="13" rx="2" fill="#f3a677" /><rect x="543.0" y="67.5" width="13" height="13" rx="2" fill="#f3a677" /><rect x="512.0" y="83.0" width="13" height="13" rx="2" fill="#ed9662" /><rect x="527.5" y="83.0" width="13" height="13" rx="2" fill="#ed9662" /><rect x="496.5" y="98.5" width="13" height="13" rx="2" fill="#ed9662" /><rect x="512.0" y="98.5" width="13" height="13" rx="2" fill="#ed9662" /><rect x="481.0" y="114.0" width="13" height="13" rx="2" fill="#e78a53" /><rect x="496.5" y="114.0" width="13" height="13" rx="2" fill="#e78a53" /><rect x="465.5" y="129.5" width="13" height="13" rx="2" fill="#e78a53" /><rect x="481.0" y="129.5" width="13" height="13" rx="2" fill="#e78a53" /><rect x="450.0" y="145.0" width="13" height="13" rx="2" fill="#dc7f49" /><rect x="465.5" y="145.0" width="13" height="13" rx="2" fill="#dc7f49" /><rect x="450.0" y="160.5" width="13" height="13" rx="2" fill="#dc7f49" /></g>
+      <g class="wf-4"><rect x="574.0" y="52.0" width="13" height="13" rx="2" fill="#f3a677" /><rect x="589.5" y="52.0" width="13" height="13" rx="2" fill="#f3a677" /><rect x="558.5" y="67.5" width="13" height="13" rx="2" fill="#f3a677" /><rect x="574.0" y="67.5" width="13" height="13" rx="2" fill="#f3a677" /><rect x="543.0" y="83.0" width="13" height="13" rx="2" fill="#ed9662" /><rect x="558.5" y="83.0" width="13" height="13" rx="2" fill="#ed9662" /><rect x="527.5" y="98.5" width="13" height="13" rx="2" fill="#ed9662" /><rect x="543.0" y="98.5" width="13" height="13" rx="2" fill="#ed9662" /><rect x="512.0" y="114.0" width="13" height="13" rx="2" fill="#e78a53" /><rect x="527.5" y="114.0" width="13" height="13" rx="2" fill="#e78a53" /><rect x="496.5" y="129.5" width="13" height="13" rx="2" fill="#e78a53" /><rect x="512.0" y="129.5" width="13" height="13" rx="2" fill="#e78a53" /><rect x="481.0" y="145.0" width="13" height="13" rx="2" fill="#dc7f49" /><rect x="496.5" y="145.0" width="13" height="13" rx="2" fill="#dc7f49" /><rect x="465.5" y="160.5" width="13" height="13" rx="2" fill="#dc7f49" /><rect x="481.0" y="160.5" width="13" height="13" rx="2" fill="#dc7f49" /><rect x="450.0" y="176.0" width="13" height="13" rx="2" fill="#cf7440" /><rect x="465.5" y="176.0" width="13" height="13" rx="2" fill="#cf7440" /><rect x="450.0" y="191.5" width="13" height="13" rx="2" fill="#486b6b" /></g>
+      <g class="wf-5"><rect x="589.5" y="67.5" width="13" height="13" rx="2" fill="#f3a677" /><rect x="574.0" y="83.0" width="13" height="13" rx="2" fill="#ed9662" /><rect x="589.5" y="83.0" width="13" height="13" rx="2" fill="#ed9662" /><rect x="558.5" y="98.5" width="13" height="13" rx="2" fill="#ed9662" /><rect x="574.0" y="98.5" width="13" height="13" rx="2" fill="#ed9662" /><rect x="543.0" y="114.0" width="13" height="13" rx="2" fill="#e78a53" /><rect x="558.5" y="114.0" width="13" height="13" rx="2" fill="#e78a53" /><rect x="527.5" y="129.5" width="13" height="13" rx="2" fill="#e78a53" /><rect x="543.0" y="129.5" width="13" height="13" rx="2" fill="#e78a53" /><rect x="512.0" y="145.0" width="13" height="13" rx="2" fill="#dc7f49" /><rect x="527.5" y="145.0" width="13" height="13" rx="2" fill="#dc7f49" /><rect x="496.5" y="160.5" width="13" height="13" rx="2" fill="#dc7f49" /><rect x="512.0" y="160.5" width="13" height="13" rx="2" fill="#dc7f49" /><rect x="481.0" y="176.0" width="13" height="13" rx="2" fill="#cf7440" /><rect x="496.5" y="176.0" width="13" height="13" rx="2" fill="#cf7440" /><rect x="465.5" y="191.5" width="13" height="13" rx="2" fill="#486b6b" /><rect x="481.0" y="191.5" width="13" height="13" rx="2" fill="#486b6b" /></g>
+      <g class="wf-6"><rect x="589.5" y="98.5" width="13" height="13" rx="2" fill="#ed9662" /><rect x="574.0" y="114.0" width="13" height="13" rx="2" fill="#e78a53" /><rect x="589.5" y="114.0" width="13" height="13" rx="2" fill="#e78a53" /><rect x="558.5" y="129.5" width="13" height="13" rx="2" fill="#e78a53" /><rect x="574.0" y="129.5" width="13" height="13" rx="2" fill="#e78a53" /><rect x="543.0" y="145.0" width="13" height="13" rx="2" fill="#dc7f49" /><rect x="558.5" y="145.0" width="13" height="13" rx="2" fill="#dc7f49" /><rect x="527.5" y="160.5" width="13" height="13" rx="2" fill="#dc7f49" /><rect x="543.0" y="160.5" width="13" height="13" rx="2" fill="#dc7f49" /><rect x="512.0" y="176.0" width="13" height="13" rx="2" fill="#cf7440" /><rect x="527.5" y="176.0" width="13" height="13" rx="2" fill="#cf7440" /><rect x="496.5" y="191.5" width="13" height="13" rx="2" fill="#486b6b" /><rect x="512.0" y="191.5" width="13" height="13" rx="2" fill="#486b6b" /></g>
+      <g class="wf-7"><rect x="589.5" y="129.5" width="13" height="13" rx="2" fill="#e78a53" /><rect x="574.0" y="145.0" width="13" height="13" rx="2" fill="#dc7f49" /><rect x="589.5" y="145.0" width="13" height="13" rx="2" fill="#dc7f49" /><rect x="558.5" y="160.5" width="13" height="13" rx="2" fill="#dc7f49" /><rect x="574.0" y="160.5" width="13" height="13" rx="2" fill="#dc7f49" /><rect x="543.0" y="176.0" width="13" height="13" rx="2" fill="#cf7440" /><rect x="558.5" y="176.0" width="13" height="13" rx="2" fill="#cf7440" /><rect x="527.5" y="191.5" width="13" height="13" rx="2" fill="#486b6b" /><rect x="543.0" y="191.5" width="13" height="13" rx="2" fill="#709696" /></g>
+      <g class="wf-8"><rect x="589.5" y="160.5" width="13" height="13" rx="2" fill="#dc7f49" /><rect x="574.0" y="176.0" width="13" height="13" rx="2" fill="#cf7440" /><rect x="589.5" y="176.0" width="13" height="13" rx="2" fill="#cf7440" /><rect x="558.5" y="191.5" width="13" height="13" rx="2" fill="#709696" /><rect x="574.0" y="191.5" width="13" height="13" rx="2" fill="#709696" /></g>
+      <g class="wf-9"><rect x="589.5" y="191.5" width="13" height="13" rx="2" fill="#b88240" /></g>
+    
+      <g class="lg-0">
+        <rect x="626.5" y="57" width="10" height="10" rx="2" fill="#e78a53" />
+        <text x="643.5" y="66" fill="#e8e3dc" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">JavaScript</text>
+        <text x="818" y="66" fill="#9a958e" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" text-anchor="end">90.8%</text>
+      </g>
+
+      <g class="lg-1">
+        <rect x="626.5" y="85" width="10" height="10" rx="2" fill="#5f8787" />
+        <text x="643.5" y="94" fill="#e8e3dc" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">TypeScript</text>
+        <text x="818" y="94" fill="#9a958e" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" text-anchor="end">5.8%</text>
+      </g>
+
+      <g class="lg-2">
+        <rect x="626.5" y="113" width="10" height="10" rx="2" fill="#8db3b3" />
+        <text x="643.5" y="122" fill="#e8e3dc" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">CSS</text>
+        <text x="818" y="122" fill="#9a958e" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" text-anchor="end">2.8%</text>
+      </g>
+
+      <g class="lg-3">
+        <rect x="626.5" y="141" width="10" height="10" rx="2" fill="#d9a05b" />
+        <text x="643.5" y="150" fill="#e8e3dc" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">HTML</text>
+        <text x="818" y="150" fill="#9a958e" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" text-anchor="end">0.6%</text>
+      </g>
+    <text class="lg-sum" x="626.5" y="198" fill="#6f6a64" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">511.6 KB &#183; 10 repos</text>
+  </g>
+  <rect x="428.5" y="0.5" width="411" height="231" rx="6" ry="6" fill="none" stroke="#322f35" stroke-width="1" />
+</svg>
